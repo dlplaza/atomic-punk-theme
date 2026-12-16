@@ -1,0 +1,25 @@
+<idea-plugin>
+  <id>dlplaza.atomic-punk-theme</id>
+  <name>Atomic Punk Theme</name>
+  <version>0.2.0</version>
+  <vendor url="https://github.com/dlplaza">dlplaza</vendor>
+  <idea-version since-build="253"/>
+  <description><![CDATA[<p><b>Atomic Punk</b>: IDE themes with an underground retro punk look from the 80s and 90s.</p>
+<p>The code always keeps the <b>Atom One Dark</b> base (One Dark Vivid syntax colors), the palette so many developers already know.
+What changes from one variant to another is the IDE theme: light or dark base and the accent color with its shades.</p>
+<p>Variants:</p>
+<ul>
+  <li><b>Retro Dark Pink</b>: dark neutral greys with subtle #EA005E accents.</li>
+</ul>
+<p>Choose a variant in Settings | Appearance &amp; Behavior | Appearance | Theme.</p>]]></description>
+  <change-notes><![CDATA[
+<ul>
+  <li>First release of <b>Atomic Punk Theme</b>.</li>
+  <li>New variant <b>Retro Dark Pink</b>: dark neutral greys, subtle #EA005E accents and One Dark Vivid syntax colors.</li>
+</ul>
+]]></change-notes>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="6933d2b5-b980-48bd-b2c1-41021c84f771" path="/retro-dark-pink.theme.json"/>
+  </extensions>
+</idea-plugin>
