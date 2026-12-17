@@ -8,7 +8,13 @@ itself: a light or dark base and a **core color** that shows up in subtle touche
 
 Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Code and other editors is planned.
 
-<!-- TODO: add screenshots (1280x800) -->
+### Retro Dark Pink
+
+![Retro Dark Pink: dark neutral greys with #EA005E accents](docs/screenshots/retro-dark-pink.png)
+
+### Retro Light Pink
+
+![Retro Light Pink: light neutral greys with #9F0E48 and #EA005E accents](docs/screenshots/retro-light-pink.png)
 
 ## Variants
 
@@ -79,6 +85,7 @@ The script packages `src/` into `dist/atomic-punk-theme.jar`.
 ```text
 atomic-punk-theme/
 ├── build.ps1                       # packages src/ into the plugin .jar
+├── docs/screenshots/               # README and Marketplace screenshots (not in the .jar)
 └── src/                            # everything here goes into the .jar
     ├── META-INF/
     │   ├── plugin.xml              # plugin id, name, description and themes

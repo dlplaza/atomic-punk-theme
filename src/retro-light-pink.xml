@@ -2764,6 +2764,7 @@
         <option name="FOREGROUND" value="315F44"/>
       </value>
     </option>
+    <option name="JS.PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
     <option name="KUBERNETES_POD_STATUS_ERROR">
       <value>
         <option name="FOREGROUND" value="A72525"/>

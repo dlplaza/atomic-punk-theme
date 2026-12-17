@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>dlplaza.atomic-punk-theme</id>
   <name>Atomic Punk Theme</name>
-  <version>0.2.0</version>
+  <version>1.0.0</version>
   <vendor url="https://github.com/dlplaza">dlplaza</vendor>
   <idea-version since-build="253"/>
   <description><![CDATA[<p><b>Atomic Punk</b>: IDE themes with an underground retro punk look from the 80s and 90s.</p>

@@ -84,7 +84,9 @@
         "endBorderColor": "#9F0E48",
         "focusedBorderColor": "accentColor",
         "focusColor": "accentColor"
-      }
+      },
+      "arc": 8,
+      "minimumSize": "72,28"
     },
     "Borders": {
       "color": "#302F2F",
@@ -98,7 +100,9 @@
         "iconColor": "#bbbbbb",
         "disabledIconColor": "#313030",
         "nonEditableBackground": "#302F2F"
-      }
+      },
+      "minimumSize": "49,28",
+      "padding": "1,9,1,6"
     },
     "ComboPopup.border": "1,1,1,1,2d3137",
     "CompletionPopup": {
@@ -115,7 +119,9 @@
       "errorFocusColor": "#802d43",
       "inactiveErrorFocusColor": "#522530",
       "warningFocusColor": "#8c812b",
-      "inactiveWarningFocusColor": "#47441f"
+      "inactiveWarningFocusColor": "#47441f",
+      "arc": 8,
+      "arrowAreaWidth": "28"
     },
     "Counter": {
       "background": "#424141",
@@ -145,7 +151,9 @@
     "EditorPane.inactiveBackground": "#262525",
     "EditorTabs": {
       "underlinedTabBackground": "#262525",
-      "inactiveUnderlinedTabBackground": "#212020"
+      "inactiveUnderlinedTabBackground": "#212020",
+      "underlineArc": 4,
+      "underlineHeight": 4
     },
     "FileColor": {
       "Yellow": "#3B1E29",
@@ -179,14 +187,20 @@
     },
     "List": {
       "selectionBackground": "#454444",
-      "selectionForeground": "#ffffff"
+      "selectionForeground": "#ffffff",
+      "rowHeight": 24,
+      "border": "4,0,4,0",
+      "Button.separatorInset": 4,
+      "Button.leftRightInset": 8
     },
     "MainToolbar": {
       "inactiveBackground": "#1E1D1D",
       "background": "backgroundColor",
       "Dropdown": {
-        "hoverBackground": "#424141"
-      }
+        "hoverBackground": "#424141",
+        "maxWidth": 350
+      },
+      "Icon.insets": "5,5,5,5"
     },
     "MemoryIndicator": {
       "allocatedBackground": "#304676",
@@ -212,7 +226,8 @@
         "errorForeground": "#bbbbbb",
         "errorBackground": "#802d43",
         "errorBorderColor": "#552029"
-      }
+      },
+      "Shadow.borderInsets": "5,5,5,5"
     },
     "NotificationsToolwindow.newNotification.background": "notificationBackground",
     "NotificationsToolwindow.newNotification.hoverBackground": "#424141",
@@ -306,7 +321,10 @@
     "TabbedPane": {
       "underlineColor": "accentColor",
       "contentAreaColor": "#383737",
-      "hoverColor": "#383737"
+      "hoverColor": "#383737",
+      "tabHeight": 40,
+      "tabSelectionArc": 4,
+      "tabInsets": "0,12,0,12"
     },
     "Table": {
       "background": "#212020",
@@ -330,7 +348,8 @@
     },
     "TextField": {
       "background": "#212020",
-      "selectionBackground": "#474646"
+      "selectionBackground": "#474646",
+      "minimumSize": "49,28"
     },
     "ToggleButton": {
       "onForeground": "#ffffff",
@@ -352,7 +371,8 @@
       },
       "Header": {
         "background": "#262525",
-        "inactiveBackground": "#212020"
+        "inactiveBackground": "#212020",
+        "font.size.offset": 0
       },
       "HeaderTab": {
         "hoverBackground": "#383737",
@@ -363,13 +383,16 @@
     },
     "TitlePane": {
       "infoForeground": "infoForeground",
-      "inactiveInfoForeground": "#75756D"
+      "inactiveInfoForeground": "#75756D",
+      "Button.preferredSize": "40,40",
+      "Button.preferredSize.compact": "40,30"
     },
     "Tree": {
       "selectionBackground": "#454444",
       "modifiedItemForeground": "accentColor",
       "selectionInactiveForeground": "foregroundColor",
-      "rowHeight": 20
+      "rowHeight": 20,
+      "border": "4,12,4,12"
     },
     "ValidationTooltip": {
       "errorBackground": "#802d43",
@@ -398,6 +421,21 @@
       "separatorColor": "#313030",
       "SidePanel.background": "#212020",
       "Details.background": "backgroundColor"
+    },
+    "Ide": {
+      "Shadow.borderInsets": "16,16,16,16"
+    },
+    "Spinner": {
+      "minimumSize": "72,28"
+    },
+    "StatusBar": {
+      "Breadcrumbs.chevronInset": 0
+    },
+    "HelpTooltip": {
+      "verticalGap": 6
+    },
+    "ContextHelp": {
+      "fontSizeOffset.os.windows": 0
     }
   },
   "icons": {

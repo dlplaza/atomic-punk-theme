@@ -90,6 +90,8 @@
         "focusedBorderColor": "#9F0E48",
         "focusColor": "#9F0E48"
       },
+      "arc": 8,
+      "minimumSize": "72,28",
       "Split": {
         "default": {
           "separatorColor": "#CF6F96"
@@ -109,6 +111,8 @@
         "disabledIconColor": "#818080",
         "nonEditableBackground": "#C5C4C4"
       },
+      "minimumSize": "49,28",
+      "padding": "1,9,1,6",
       "modifiedItemForeground": "accentColor"
     },
     "ComboPopup.border": "1,1,1,1,b4b3b3",
@@ -127,6 +131,8 @@
       "inactiveErrorFocusColor": "#D39EAB",
       "warningFocusColor": "#d5cb80",
       "inactiveWarningFocusColor": "#d7d3a3",
+      "arc": 8,
+      "arrowAreaWidth": "28",
       "focusColor": "#CF6F96",
       "focusedBorderColor": "#9F0E48"
     },
@@ -161,6 +167,8 @@
     "EditorTabs": {
       "underlinedTabBackground": "#CFCECE",
       "inactiveUnderlinedTabBackground": "#CBCACA",
+      "underlineArc": 4,
+      "underlineHeight": 4,
       "underlineColor": "#9F0E48",
       "inactiveUnderlineColor": "accentColor"
     },
@@ -204,6 +212,10 @@
     "List": {
       "selectionBackground": "#AEADAD",
       "selectionForeground": "#ffffff",
+      "rowHeight": 24,
+      "border": "4,0,4,0",
+      "Button.separatorInset": 4,
+      "Button.leftRightInset": 8,
       "hoverBackground": "#C1C0C0",
       "Button": {
         "hoverBackground": "#C1C0C0"
@@ -213,8 +225,10 @@
       "inactiveBackground": "#C0BFBF",
       "background": "#B9B8B8",
       "Dropdown": {
-        "hoverBackground": "#B1B0B0"
-      }
+        "hoverBackground": "#B1B0B0",
+        "maxWidth": 350
+      },
+      "Icon.insets": "5,5,5,5"
     },
     "MemoryIndicator": {
       "allocatedBackground": "#8CA2D0",
@@ -241,6 +255,7 @@
         "errorBackground": "#d4859a",
         "errorBorderColor": "#552029"
       },
+      "Shadow.borderInsets": "5,5,5,5",
       "linkForeground": "#9F0E48"
     },
     "NotificationsToolwindow.newNotification.background": "notificationBackground",
@@ -339,6 +354,9 @@
       "underlineColor": "#9F0E48",
       "contentAreaColor": "#BCBBBB",
       "hoverColor": "#BCBBBB",
+      "tabHeight": 40,
+      "tabSelectionArc": 4,
+      "tabInsets": "0,12,0,12",
       "focusColor": "#BCBBBB",
       "selected": "#BCBBBB"
     },
@@ -365,7 +383,8 @@
     },
     "TextField": {
       "background": "#CBCACA",
-      "selectionBackground": "#ACABAB"
+      "selectionBackground": "#ACABAB",
+      "minimumSize": "49,28"
     },
     "ToggleButton": {
       "onForeground": "#ffffff",
@@ -392,7 +411,8 @@
       },
       "Header": {
         "background": "#CFCECE",
-        "inactiveBackground": "#CBCACA"
+        "inactiveBackground": "#CBCACA",
+        "font.size.offset": 0
       },
       "HeaderTab": {
         "hoverBackground": "#BCBBBB",
@@ -414,13 +434,16 @@
     },
     "TitlePane": {
       "infoForeground": "infoForeground",
-      "inactiveInfoForeground": "#7A7979"
+      "inactiveInfoForeground": "#7A7979",
+      "Button.preferredSize": "40,40",
+      "Button.preferredSize.compact": "40,30"
     },
     "Tree": {
       "selectionBackground": "#AEADAD",
       "modifiedItemForeground": "accentColor",
       "selectionInactiveForeground": "foregroundColor",
       "rowHeight": 20,
+      "border": "4,12,4,12",
       "hoverBackground": "#C1C0C0",
       "selectionBorderColor": "#BCBBBB"
     },
@@ -461,6 +484,26 @@
       "SidePanel.background": "#CBCACA",
       "Details.background": "backgroundColor"
     },
+    "Ide": {
+      "Shadow.borderInsets": "16,16,16,16"
+    },
+    "Spinner": {
+      "minimumSize": "72,28",
+      "darcula": {
+        "enabledButtonColor": "#B1B0B0"
+      }
+    },
+    "StatusBar": {
+      "Breadcrumbs.chevronInset": 0,
+      "LightEditBackground": "#C7C6C6",
+      "background": "#B9B8B8"
+    },
+    "HelpTooltip": {
+      "verticalGap": 6
+    },
+    "ContextHelp": {
+      "fontSizeOffset.os.windows": 0
+    },
     "CombinedDiff": {
       "BlockBorder": {
         "selectedActiveColor": "accentColor"
@@ -479,15 +522,6 @@
     },
     "SegmentedButton": {
       "focusedSelectedButtonColor": "#BCBBBB"
-    },
-    "Spinner": {
-      "darcula": {
-        "enabledButtonColor": "#B1B0B0"
-      }
-    },
-    "StatusBar": {
-      "LightEditBackground": "#C7C6C6",
-      "background": "#B9B8B8"
     },
     "MainWindow": {
       "background": "#B9B8B8"
