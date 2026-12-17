@@ -16,14 +16,24 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 
 ![Retro Light Pink: light neutral greys with #9F0E48 and #EA005E accents](docs/screenshots/retro-light-pink.png)
 
+### Retro Dark Orange
+
+![Retro Dark Orange: dark neutral greys with #DA3B01 accents](docs/screenshots/retro-dark-orange.png)
+
+### Retro Light Orange
+
+![Retro Light Orange: light neutral greys with #94320E and #DA3B01 accents](docs/screenshots/retro-light-orange.png)
+
 ## Variants
 
-| Variant          | Base                     | Core color (primary / secondary) |
-|------------------|--------------------------|----------------------------------|
-| Retro Dark Pink  | Dark neutral grey        | `#EA005E` / `#9F0E48`            |
-| Retro Light Pink | Light neutral grey       | `#EA005E` / `#9F0E48`            |
+| Variant            | Base               | Core color (primary / secondary) |
+|--------------------|--------------------|----------------------------------|
+| Retro Dark Pink    | Dark neutral grey  | `#EA005E` / `#9F0E48`            |
+| Retro Light Pink   | Light neutral grey | `#EA005E` / `#9F0E48`            |
+| Retro Dark Orange  | Dark neutral grey  | `#DA3B01` / `#94320E`            |
+| Retro Light Orange | Light neutral grey | `#DA3B01` / `#94320E`            |
 
-Orange and Green variants, each with a dark and a light version, are on the way.
+Green and Purple variants, each with a dark and a light version, are on the way.
 
 ## Core color
 
@@ -93,7 +103,8 @@ atomic-punk-theme/
     ├── retro-dark-pink.theme.json  # UI theme: panels, tabs, buttons...
     ├── retro-dark-pink.xml         # editor color scheme: code, gutter, git colors...
     ├── retro-light-pink.theme.json # light variant of the UI theme
-    └── retro-light-pink.xml        # light variant of the editor color scheme
+    ├── retro-light-pink.xml        # light variant of the editor color scheme
+    └── retro-*-orange.*            # Orange variants: the same four files with the #DA3B01 core
 ```
 
 ## Credits
