@@ -2,9 +2,9 @@
 
 IDE themes with an underground retro punk look from the 80s and 90s.
 
-The code always keeps the **Atom One Dark** base (One Dark Vivid syntax colors), the palette many developers
-already know. What changes from one variant to another is the IDE itself: a light or dark base and a
-**core color** that shows up in subtle touches, never in your face.
+The code always keeps the **Atom One** palette many developers already know: One Dark Vivid on dark
+variants and a tuned Atom One Light on light ones. What changes from one variant to another is the IDE
+itself: a light or dark base and a **core color** that shows up in subtle touches, never in your face.
 
 Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Code and other editors is planned.
 
@@ -12,17 +12,36 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 
 ## Variants
 
-| Variant         | Base | Core color |
-|-----------------|------|------------|
-| Retro Dark Pink | Dark | `#EA005E`  |
+| Variant          | Base                     | Core color (primary / secondary) |
+|------------------|--------------------------|----------------------------------|
+| Retro Dark Pink  | Dark neutral grey        | `#EA005E` / `#9F0E48`            |
+| Retro Light Pink | Light neutral grey       | `#EA005E` / `#9F0E48`            |
 
-More variants are on the way.
+Orange and Green variants, each with a dark and a light version, are on the way.
+
+## Core color
+
+Every color comes as a pair, shared by its dark and light variants:
+
+- **Primary:** the color that names the variant.
+- **Secondary:** a darker shade born from the primary (same hue).
+
+Each base gives the most important state the color that reads best on it:
+
+| Base  | Focused and active states, links | Unfocused states |
+|-------|----------------------------------|------------------|
+| Dark  | primary                          | secondary        |
+| Light | secondary                        | primary          |
+
+A beautiful core color is useless if the IDE is hard to read.
 
 ## Design rules
 
-- **Code colors never change:** every variant uses One Dark Vivid syntax highlighting.
+- **Familiar code colors:** One Dark Vivid on dark variants, Atom One Light on light ones, tuned so every
+  color keeps at least 4:1 contrast on its background.
 - **Neutral greys:** no blue or green tint in the UI greys.
-- **The core color stays subtle:** it marks focus and accents, with a darker shade for unfocused states.
+- **Easy on the eyes:** light variants use a light grey instead of white, to cut glare.
+- **The core color stays subtle:** focus, accents and IntelliJ's own icons, never large areas.
 - **Git colors keep their usual meaning:** green for added, blue for modified, red for conflicts and
   untracked, grey for ignored, with a soft neon touch.
 
@@ -65,7 +84,9 @@ atomic-punk-theme/
     │   ├── plugin.xml              # plugin id, name, description and themes
     │   └── pluginIcon.svg          # plugin icon (40x40)
     ├── retro-dark-pink.theme.json  # UI theme: panels, tabs, buttons...
-    └── retro-dark-pink.xml         # editor color scheme: code, gutter, git colors...
+    ├── retro-dark-pink.xml         # editor color scheme: code, gutter, git colors...
+    ├── retro-light-pink.theme.json # light variant of the UI theme
+    └── retro-light-pink.xml        # light variant of the editor color scheme
 ```
 
 ## Credits
