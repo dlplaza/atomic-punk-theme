@@ -1,10 +1,10 @@
 {
-  "name": "Retro Dark Purple",
+  "name": "Retro Dark Pink",
   "dark": true,
   "author": "dlplaza",
-  "editorScheme": "/retro-dark-purple.xml",
+  "editorScheme": "/themes/retro-dark-pink/retro-dark-pink.xml",
   "colors": {
-    "accentColor": "#8F4DFF",
+    "accentColor": "#EA005E",
     "backgroundColor": "#1B1A1A",
     "borderColor": "#302F2F",
     "infoForeground": "#848383",
@@ -80,8 +80,8 @@
         "foreground": "#ffffff",
         "startBackground": "#3A3939",
         "endBackground": "#3A3939",
-        "startBorderColor": "#6014E2",
-        "endBorderColor": "#6014E2",
+        "startBorderColor": "#9F0E48",
+        "endBorderColor": "#9F0E48",
         "focusedBorderColor": "accentColor",
         "focusColor": "accentColor"
       },
@@ -129,7 +129,7 @@
     },
     "DefaultTabs": {
       "underlineColor": "accentColor",
-      "inactiveUnderlineColor": "#6014E2",
+      "inactiveUnderlineColor": "#9F0E48",
       "hoverBackground": "#383737"
     },
     "DragAndDrop": {
@@ -156,7 +156,7 @@
       "underlineHeight": 4
     },
     "FileColor": {
-      "Yellow": "#3A2B54",
+      "Yellow": "#3B1E29",
       "Green": "#293a24",
       "Blue": "#24354f",
       "Violet": "#2d1942",
@@ -167,7 +167,7 @@
       "foreground": "#bbbbbb",
       "background": "#424141",
       "borderColor": "#565555",
-      "linkForeground": "#AE7FFF",
+      "linkForeground": "#FF5C9A",
       "shortcutForeground": "infoForeground"
     },
     "Label": {
@@ -180,10 +180,10 @@
       "Tooltip.foreground": "#ffffff"
     },
     "Link": {
-      "activeForeground": "#AE7FFF",
-      "hoverForeground": "#AE7FFF",
-      "pressedForeground": "#AE7FFF",
-      "visitedForeground": "#AE7FFF"
+      "activeForeground": "#FF5C9A",
+      "hoverForeground": "#FF5C9A",
+      "pressedForeground": "#FF5C9A",
+      "visitedForeground": "#FF5C9A"
     },
     "List": {
       "selectionBackground": "#454444",
@@ -443,13 +443,13 @@
       "Checkbox.Background.Default.Dark": "#212020",
       "Checkbox.Border.Default.Dark": "#474646",
       "Checkbox.Foreground.Selected.Dark": "#bbbbbb",
-      "Checkbox.Focus.Wide.Dark": "#8F4DFF",
-      "Checkbox.Focus.Thin.Default.Dark": "#8F4DFF",
-      "Checkbox.Focus.Thin.Selected.Dark": "#8F4DFF",
+      "Checkbox.Focus.Wide.Dark": "#EA005E",
+      "Checkbox.Focus.Thin.Default.Dark": "#EA005E",
+      "Checkbox.Focus.Thin.Selected.Dark": "#EA005E",
       "Checkbox.Background.Disabled.Dark": "#1B1A1A",
       "Checkbox.Border.Disabled.Dark": "#313030",
       "Checkbox.Foreground.Disabled.Dark": "#75756D",
-      "#CED0D6": "#8F4DFF"
+      "#CED0D6": "#EA005E"
     }
   }
 }

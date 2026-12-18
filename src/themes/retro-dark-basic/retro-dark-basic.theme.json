@@ -1,10 +1,10 @@
 {
-  "name": "Retro Dark Orange",
+  "name": "Retro Dark Basic",
   "dark": true,
   "author": "dlplaza",
-  "editorScheme": "/retro-dark-orange.xml",
+  "editorScheme": "/themes/retro-dark-basic/retro-dark-basic.xml",
   "colors": {
-    "accentColor": "#DA3B01",
+    "accentColor": "#EAEAEA",
     "backgroundColor": "#1B1A1A",
     "borderColor": "#302F2F",
     "infoForeground": "#848383",
@@ -80,8 +80,8 @@
         "foreground": "#ffffff",
         "startBackground": "#3A3939",
         "endBackground": "#3A3939",
-        "startBorderColor": "#94320E",
-        "endBorderColor": "#94320E",
+        "startBorderColor": "#ADADAD",
+        "endBorderColor": "#ADADAD",
         "focusedBorderColor": "accentColor",
         "focusColor": "accentColor"
       },
@@ -129,7 +129,7 @@
     },
     "DefaultTabs": {
       "underlineColor": "accentColor",
-      "inactiveUnderlineColor": "#94320E",
+      "inactiveUnderlineColor": "#ADADAD",
       "hoverBackground": "#383737"
     },
     "DragAndDrop": {
@@ -156,7 +156,7 @@
       "underlineHeight": 4
     },
     "FileColor": {
-      "Yellow": "#37231C",
+      "Yellow": "#272626",
       "Green": "#293a24",
       "Blue": "#24354f",
       "Violet": "#2d1942",
@@ -167,7 +167,7 @@
       "foreground": "#bbbbbb",
       "background": "#424141",
       "borderColor": "#565555",
-      "linkForeground": "#FE7847",
+      "linkForeground": "#EAEAEA",
       "shortcutForeground": "infoForeground"
     },
     "Label": {
@@ -180,10 +180,10 @@
       "Tooltip.foreground": "#ffffff"
     },
     "Link": {
-      "activeForeground": "#FE7847",
-      "hoverForeground": "#FE7847",
-      "pressedForeground": "#FE7847",
-      "visitedForeground": "#FE7847"
+      "activeForeground": "#EAEAEA",
+      "hoverForeground": "#EAEAEA",
+      "pressedForeground": "#EAEAEA",
+      "visitedForeground": "#EAEAEA"
     },
     "List": {
       "selectionBackground": "#454444",
@@ -249,9 +249,9 @@
       "Button": {
         "installForeground": "accentColor",
         "installBorderColor": "accentColor",
-        "installFillForeground": "#ffffff",
+        "installFillForeground": "#262525",
         "installFillBackground": "accentColor",
-        "updateForeground": "#ffffff",
+        "updateForeground": "#262525",
         "updateBackground": "accentColor",
         "updateBorderColor": "accentColor"
       },
@@ -352,7 +352,7 @@
       "minimumSize": "49,28"
     },
     "ToggleButton": {
-      "onForeground": "#ffffff",
+      "onForeground": "#262525",
       "onBackground": "accentColor",
       "offForeground": "#A09F9F",
       "offBackground": "#424141",
@@ -443,13 +443,13 @@
       "Checkbox.Background.Default.Dark": "#212020",
       "Checkbox.Border.Default.Dark": "#474646",
       "Checkbox.Foreground.Selected.Dark": "#bbbbbb",
-      "Checkbox.Focus.Wide.Dark": "#DA3B01",
-      "Checkbox.Focus.Thin.Default.Dark": "#DA3B01",
-      "Checkbox.Focus.Thin.Selected.Dark": "#DA3B01",
+      "Checkbox.Focus.Wide.Dark": "#EAEAEA",
+      "Checkbox.Focus.Thin.Default.Dark": "#EAEAEA",
+      "Checkbox.Focus.Thin.Selected.Dark": "#EAEAEA",
       "Checkbox.Background.Disabled.Dark": "#1B1A1A",
       "Checkbox.Border.Disabled.Dark": "#313030",
       "Checkbox.Foreground.Disabled.Dark": "#75756D",
-      "#CED0D6": "#DA3B01"
+      "#CED0D6": "#EAEAEA"
     }
   }
 }

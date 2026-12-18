@@ -130,20 +130,21 @@ The script packages `src/` into `dist/atomic-punk-theme.jar`.
 
 ```text
 atomic-punk-theme/
-├── build.ps1                       # packages src/ into the plugin .jar
-├── docs/screenshots/               # README and Marketplace screenshots (not in the .jar)
-└── src/                            # everything here goes into the .jar
+├── build.ps1                           # packages src/ into the plugin .jar
+├── docs/screenshots/                   # README and Marketplace screenshots (not in the .jar)
+└── src/                                # everything here goes into the .jar
     ├── META-INF/
-    │   ├── plugin.xml              # plugin id, name, description and themes
-    │   └── pluginIcon.svg          # plugin icon (40x40)
-    ├── retro-dark-pink.theme.json  # UI theme: panels, tabs, buttons...
-    ├── retro-dark-pink.xml         # editor color scheme: code, gutter, git colors...
-    ├── retro-light-pink.theme.json # light variant of the UI theme
-    ├── retro-light-pink.xml        # light variant of the editor color scheme
-    ├── retro-*-orange.*            # Orange variants: the same four files with the #DA3B01 core
-    ├── retro-*-green.*             # Green variants: the same four files with the #328707 core
-    ├── retro-*-purple.*            # Purple variants: the same four files with the #8F4DFF core
-    └── retro-*-basic.*             # Basic variants: no color, #EAEAEA (dark) and #444444 (light) greys
+    │   ├── plugin.xml                  # plugin id, name, description and themes
+    │   └── pluginIcon.svg              # plugin icon (40x40)
+    └── themes/                         # one folder per theme, with its two files
+        ├── retro-dark-pink/
+        │   ├── retro-dark-pink.theme.json  # UI theme: panels, tabs, buttons...
+        │   └── retro-dark-pink.xml         # editor color scheme: code, gutter, git colors...
+        ├── retro-light-pink/           # light variant: the same two files
+        ├── retro-*-orange/             # Orange variants, with the #DA3B01 core
+        ├── retro-*-green/              # Green variants, with the #328707 core
+        ├── retro-*-purple/             # Purple variants, with the #8F4DFF core
+        └── retro-*-basic/              # Basic variants: no color, #EAEAEA (dark) and #444444 (light) greys
 ```
 
 ## Credits
