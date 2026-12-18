@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>dlplaza.atomic-punk-theme</id>
   <name>Atomic Punk Theme</name>
-  <version>1.3.0</version>
+  <version>1.4.0</version>
   <vendor url="https://github.com/dlplaza">dlplaza</vendor>
   <idea-version since-build="253"/>
   <description><![CDATA[<p><b>Atomic Punk</b>: IDE themes with an underground retro punk look from the 80s and 90s.</p>
@@ -18,9 +18,17 @@ and the core color with its darker shade, swapped on each base so the IDE always
   <li><b>Retro Light Green</b>: light neutral greys (no glaring white) with subtle #275C0D and #328707 accents.</li>
   <li><b>Retro Dark Purple</b>: dark neutral greys with subtle #8F4DFF accents.</li>
   <li><b>Retro Light Purple</b>: light neutral greys (no glaring white) with subtle #6014E2 and #8F4DFF accents.</li>
+  <li><b>Retro Dark Basic</b>: dark neutral greys with no color at all, #EAEAEA accents.</li>
+  <li><b>Retro Light Basic</b>: light neutral greys with no color at all, #444444 accents.</li>
 </ul>
 <p>Choose a variant in Settings | Appearance &amp; Behavior | Appearance | Theme.</p>]]></description>
   <change-notes><![CDATA[
+<p><b>1.4.0</b></p>
+<ul>
+  <li>New variants <b>Retro Dark Basic</b> and <b>Retro Light Basic</b>: no color at all, only neutral greys.</li>
+  <li>Light variants: banners, error/warning tooltips and other spots that IntelliJ drew almost white now follow the theme's greys.</li>
+  <li>Light variants: the focus glow and the tint of excluded folders and files outside the project now have the same intensity in every color.</li>
+</ul>
 <p><b>1.3.0</b></p>
 <ul>
   <li>New variants <b>Retro Dark Purple</b> and <b>Retro Light Purple</b>: the same themes with the #8F4DFF core color.</li>
@@ -54,5 +62,7 @@ and the core color with its darker shade, swapped on each base so the IDE always
     <themeProvider id="2f9b0df1-ff47-4ace-a8a9-cc70fb3c74fd" path="/retro-light-green.theme.json"/>
     <themeProvider id="b25d594d-20c4-4fa2-8401-1b09bedeba64" path="/retro-dark-purple.theme.json"/>
     <themeProvider id="58703bff-c388-48c4-85f7-970610aa9615" path="/retro-light-purple.theme.json"/>
+    <themeProvider id="09a2f502-3d88-4270-ade6-c8183898147a" path="/retro-dark-basic.theme.json"/>
+    <themeProvider id="2d187816-0136-498e-946a-aaf74d871142" path="/retro-light-basic.theme.json"/>
   </extensions>
 </idea-plugin>

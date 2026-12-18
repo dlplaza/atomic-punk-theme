@@ -40,6 +40,14 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 
 ![Retro Light Purple: light neutral greys with #6014E2 and #8F4DFF accents](docs/screenshots/retro-light-purple.png)
 
+### Retro Dark Basic
+
+![Retro Dark Basic: dark neutral greys with no color at all, #EAEAEA accents](docs/screenshots/retro-dark-basic.png)
+
+### Retro Light Basic
+
+![Retro Light Basic: light neutral greys with no color at all, #444444 accents](docs/screenshots/retro-light-basic.png)
+
 ## Variants
 
 | Variant            | Base               | Core color (primary / secondary) |
@@ -52,8 +60,8 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 | Retro Light Green  | Light neutral grey | `#328707` / `#275C0D`            |
 | Retro Dark Purple  | Dark neutral grey  | `#8F4DFF` / `#6014E2`            |
 | Retro Light Purple | Light neutral grey | `#8F4DFF` / `#6014E2`            |
-
-More variants are on the way.
+| Retro Dark Basic   | Dark neutral grey  | `#EAEAEA` / `#ADADAD`            |
+| Retro Light Basic  | Light neutral grey | `#444444` / `#6F6F6F`            |
 
 ## Core color
 
@@ -71,6 +79,10 @@ Each base gives the most important state the color that reads best on it:
 
 The one exception is the line under tabs (editor tabs and tool windows such as Terminal or Debug):
 it is the same on every base, primary when focused and secondary when unfocused.
+
+The **Basic** variants are for those who want no color at all. Each base has its own grey: it goes on
+everything focused and active on both bases (tabs included), and unfocused states get a softer grey.
+On a light base the darker grey is the one that stands out, so nothing is swapped.
 
 A beautiful core color is useless if the IDE is hard to read.
 
@@ -129,7 +141,8 @@ atomic-punk-theme/
     ├── retro-light-pink.xml        # light variant of the editor color scheme
     ├── retro-*-orange.*            # Orange variants: the same four files with the #DA3B01 core
     ├── retro-*-green.*             # Green variants: the same four files with the #328707 core
-    └── retro-*-purple.*            # Purple variants: the same four files with the #8F4DFF core
+    ├── retro-*-purple.*            # Purple variants: the same four files with the #8F4DFF core
+    └── retro-*-basic.*             # Basic variants: no color, #EAEAEA (dark) and #444444 (light) greys
 ```
 
 ## Credits
