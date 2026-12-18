@@ -43,7 +43,8 @@
       "modifiedItemForeground": "accentColor",
       "lightSelectionBackground": "#BCBBBB",
       "hoverBackground": "#C1C0C0",
-      "underlineColor": "#94320E"
+      "underlineColor": "accentColor",
+      "inactiveUnderlineColor": "#94320E"
     },
     "ActionButton": {
       "hoverBackground": "#B1B0B0",
@@ -141,8 +142,8 @@
       "foreground": "#3d3c3c"
     },
     "DefaultTabs": {
-      "underlineColor": "#94320E",
-      "inactiveUnderlineColor": "accentColor",
+      "underlineColor": "accentColor",
+      "inactiveUnderlineColor": "#94320E",
       "hoverBackground": "#BCBBBB"
     },
     "DragAndDrop": {
@@ -169,8 +170,8 @@
       "inactiveUnderlinedTabBackground": "#CBCACA",
       "underlineArc": 4,
       "underlineHeight": 4,
-      "underlineColor": "#94320E",
-      "inactiveUnderlineColor": "accentColor"
+      "underlineColor": "accentColor",
+      "inactiveUnderlineColor": "#94320E"
     },
     "FileColor": {
       "Yellow": "#D5B7AD",
@@ -351,7 +352,7 @@
     "Settings.Spotlight.borderColor": "accentColor",
     "StatusBar.background": "baseBackground",
     "TabbedPane": {
-      "underlineColor": "#94320E",
+      "underlineColor": "accentColor",
       "contentAreaColor": "#BCBBBB",
       "hoverColor": "#BCBBBB",
       "tabHeight": 40,
@@ -419,7 +420,8 @@
         "hoverInactiveBackground": "#B1B0B0",
         "selectedBackground": "#CFCECE",
         "selectedInactiveBackground": "#CBCACA",
-        "underlineColor": "#94320E"
+        "underlineColor": "accentColor",
+        "inactiveUnderlineColor": "#94320E"
       },
       "Stripe": {
         "background": "#B9B8B8",

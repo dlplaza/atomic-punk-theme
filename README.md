@@ -49,6 +49,9 @@ Each base gives the most important state the color that reads best on it:
 | Dark  | primary                          | secondary        |
 | Light | secondary                        | primary          |
 
+The one exception is the line under tabs (editor tabs and tool windows such as Terminal or Debug):
+it is the same on every base, primary when focused and secondary when unfocused.
+
 A beautiful core color is useless if the IDE is hard to read.
 
 ## Design rules

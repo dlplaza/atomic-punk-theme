@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>dlplaza.atomic-punk-theme</id>
   <name>Atomic Punk Theme</name>
-  <version>1.1.0</version>
+  <version>1.1.1</version>
   <vendor url="https://github.com/dlplaza">dlplaza</vendor>
   <idea-version since-build="253"/>
   <description><![CDATA[<p><b>Atomic Punk</b>: IDE themes with an underground retro punk look from the 80s and 90s.</p>
@@ -17,6 +17,10 @@ and the core color with its darker shade, swapped on each base so the IDE always
 </ul>
 <p>Choose a variant in Settings | Appearance &amp; Behavior | Appearance | Theme.</p>]]></description>
   <change-notes><![CDATA[
+<p><b>1.1.1</b></p>
+<ul>
+  <li>Light variants: tab underlines (editor, tool windows such as Terminal, Debug or Problems) now use the core color when focused and its darker shade when unfocused, like the dark variants.</li>
+</ul>
 <p><b>1.1.0</b></p>
 <ul>
   <li>New variants <b>Retro Dark Orange</b> and <b>Retro Light Orange</b>: the same themes with the #DA3B01 core color.</li>
