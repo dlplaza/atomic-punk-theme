@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>dlplaza.atomic-punk-theme</id>
   <name>Atomic Punk Theme</name>
-  <version>1.4.2</version>
+  <version>1.4.3</version>
   <vendor url="https://github.com/dlplaza">dlplaza</vendor>
   <idea-version since-build="253"/>
   <depends>com.intellij.modules.platform</depends>
@@ -25,13 +25,16 @@ The Basic variants skip the color entirely: only neutral greys.</p>
 </ul>
 <p>Choose a variant in Settings | Appearance &amp; Behavior | Appearance | Theme.</p>]]></description>
   <change-notes><![CDATA[
+<p><b>1.4.3</b></p>
+<ul>
+  <li>Internal: removed a duplicated dependency declaration. Nothing changes in the themes.</li>
+</ul>
 <p><b>1.4.2</b></p>
 <ul>
   <li>Internal: theme files reorganized into one folder per theme. Nothing changes in the themes.</li>
 </ul>
 <p><b>1.4.1</b></p>
 <ul>
-  <li>Available in every JetBrains IDE (WebStorm, PyCharm, PhpStorm, Rider...), not only IntelliJ IDEA.</li>
   <li>Description: the Basic variants have no color at all.</li>
 </ul>
 <p><b>1.4.0</b></p>
@@ -63,7 +66,6 @@ The Basic variants skip the color entirely: only neutral greys.</p>
   <li>New variant <b>Retro Light Pink</b>: light neutral greys, the same core color swapped for readability and tuned Atom One Light syntax colors.</li>
 </ul>
 ]]></change-notes>
-  <depends>com.intellij.modules.platform</depends>
   <extensions defaultExtensionNs="com.intellij">
     <themeProvider id="6933d2b5-b980-48bd-b2c1-41021c84f771" path="/themes/retro-dark-pink/retro-dark-pink.theme.json"/>
     <themeProvider id="91a33bad-7654-4e55-a203-d13e70800558" path="/themes/retro-light-pink/retro-light-pink.theme.json"/>
