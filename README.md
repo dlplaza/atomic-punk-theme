@@ -24,6 +24,14 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 
 ![Retro Light Orange: light neutral greys with #94320E and #DA3B01 accents](docs/screenshots/retro-light-orange.png)
 
+### Retro Dark Green
+
+![Retro Dark Green: dark neutral greys with #328707 accents](docs/screenshots/retro-dark-green.png)
+
+### Retro Light Green
+
+![Retro Light Green: light neutral greys with #275C0D and #328707 accents](docs/screenshots/retro-light-green.png)
+
 ## Variants
 
 | Variant            | Base               | Core color (primary / secondary) |
@@ -32,8 +40,10 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 | Retro Light Pink   | Light neutral grey | `#EA005E` / `#9F0E48`            |
 | Retro Dark Orange  | Dark neutral grey  | `#DA3B01` / `#94320E`            |
 | Retro Light Orange | Light neutral grey | `#DA3B01` / `#94320E`            |
+| Retro Dark Green   | Dark neutral grey  | `#328707` / `#275C0D`            |
+| Retro Light Green  | Light neutral grey | `#328707` / `#275C0D`            |
 
-Green and Purple variants, each with a dark and a light version, are on the way.
+More variants are on the way.
 
 ## Core color
 
@@ -107,7 +117,8 @@ atomic-punk-theme/
     ├── retro-dark-pink.xml         # editor color scheme: code, gutter, git colors...
     ├── retro-light-pink.theme.json # light variant of the UI theme
     ├── retro-light-pink.xml        # light variant of the editor color scheme
-    └── retro-*-orange.*            # Orange variants: the same four files with the #DA3B01 core
+    ├── retro-*-orange.*            # Orange variants: the same four files with the #DA3B01 core
+    └── retro-*-green.*             # Green variants: the same four files with the #328707 core
 ```
 
 ## Credits
