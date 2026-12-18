@@ -1,13 +1,15 @@
 <idea-plugin>
   <id>dlplaza.atomic-punk-theme</id>
   <name>Atomic Punk Theme</name>
-  <version>1.4.0</version>
+  <version>1.4.1</version>
   <vendor url="https://github.com/dlplaza">dlplaza</vendor>
   <idea-version since-build="253"/>
+  <depends>com.intellij.modules.platform</depends>
   <description><![CDATA[<p><b>Atomic Punk</b>: IDE themes with an underground retro punk look from the 80s and 90s.</p>
 <p>The code always keeps the <b>Atom One</b> palette so many developers already know: One Dark Vivid on dark variants
 and a tuned Atom One Light on light ones. What changes from one variant to another is the IDE theme: light or dark base
-and the core color with its darker shade, swapped on each base so the IDE always reads easily.</p>
+and the core color with its darker shade, swapped on each base so the IDE always reads easily.
+The Basic variants skip the color entirely: only neutral greys.</p>
 <p>Variants:</p>
 <ul>
   <li><b>Retro Dark Pink</b>: dark neutral greys with subtle #EA005E accents.</li>
@@ -23,6 +25,11 @@ and the core color with its darker shade, swapped on each base so the IDE always
 </ul>
 <p>Choose a variant in Settings | Appearance &amp; Behavior | Appearance | Theme.</p>]]></description>
   <change-notes><![CDATA[
+<p><b>1.4.1</b></p>
+<ul>
+  <li>Available in every JetBrains IDE (WebStorm, PyCharm, PhpStorm, Rider...), not only IntelliJ IDEA.</li>
+  <li>Description: the Basic variants have no color at all.</li>
+</ul>
 <p><b>1.4.0</b></p>
 <ul>
   <li>New variants <b>Retro Dark Basic</b> and <b>Retro Light Basic</b>: no color at all, only neutral greys.</li>

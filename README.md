@@ -4,7 +4,8 @@ IDE themes with an underground retro punk look from the 80s and 90s.
 
 The code always keeps the **Atom One** palette many developers already know: One Dark Vivid on dark
 variants and a tuned Atom One Light on light ones. What changes from one variant to another is the IDE
-itself: a light or dark base and a **core color** that shows up in subtle touches, never in your face.
+itself: a light or dark base and a **core color** that shows up in subtle touches, never in your face
+(or no color at all, in the Basic variants).
 
 Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Code and other editors is planned.
 
