@@ -32,6 +32,14 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 
 ![Retro Light Green: light neutral greys with #275C0D and #328707 accents](docs/screenshots/retro-light-green.png)
 
+### Retro Dark Purple
+
+![Retro Dark Purple: dark neutral greys with #8F4DFF accents](docs/screenshots/retro-dark-purple.png)
+
+### Retro Light Purple
+
+![Retro Light Purple: light neutral greys with #6014E2 and #8F4DFF accents](docs/screenshots/retro-light-purple.png)
+
 ## Variants
 
 | Variant            | Base               | Core color (primary / secondary) |
@@ -42,6 +50,8 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 | Retro Light Orange | Light neutral grey | `#DA3B01` / `#94320E`            |
 | Retro Dark Green   | Dark neutral grey  | `#328707` / `#275C0D`            |
 | Retro Light Green  | Light neutral grey | `#328707` / `#275C0D`            |
+| Retro Dark Purple  | Dark neutral grey  | `#8F4DFF` / `#6014E2`            |
+| Retro Light Purple | Light neutral grey | `#8F4DFF` / `#6014E2`            |
 
 More variants are on the way.
 
@@ -118,7 +128,8 @@ atomic-punk-theme/
     ├── retro-light-pink.theme.json # light variant of the UI theme
     ├── retro-light-pink.xml        # light variant of the editor color scheme
     ├── retro-*-orange.*            # Orange variants: the same four files with the #DA3B01 core
-    └── retro-*-green.*             # Green variants: the same four files with the #328707 core
+    ├── retro-*-green.*             # Green variants: the same four files with the #328707 core
+    └── retro-*-purple.*            # Purple variants: the same four files with the #8F4DFF core
 ```
 
 ## Credits
