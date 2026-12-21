@@ -35,11 +35,11 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 
 ### Retro Dark Purple
 
-![Retro Dark Purple: dark neutral greys with #8F4DFF accents](docs/screenshots/retro-dark-purple.png)
+![Retro Dark Purple: dark neutral greys with #7F66CB accents](docs/screenshots/retro-dark-purple.png)
 
 ### Retro Light Purple
 
-![Retro Light Purple: light neutral greys with #6014E2 and #8F4DFF accents](docs/screenshots/retro-light-purple.png)
+![Retro Light Purple: light neutral greys with #5942A0 and #7F66CB accents](docs/screenshots/retro-light-purple.png)
 
 ### Retro Dark Basic
 
