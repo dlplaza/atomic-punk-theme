@@ -59,8 +59,8 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 | Retro Light Orange | Light neutral grey | `#DA3B01` / `#94320E`            |
 | Retro Dark Green   | Dark neutral grey  | `#328707` / `#275C0D`            |
 | Retro Light Green  | Light neutral grey | `#328707` / `#275C0D`            |
-| Retro Dark Purple  | Dark neutral grey  | `#8F4DFF` / `#6014E2`            |
-| Retro Light Purple | Light neutral grey | `#8F4DFF` / `#6014E2`            |
+| Retro Dark Purple  | Dark neutral grey  | `#7F66CB` / `#5942A0`            |
+| Retro Light Purple | Light neutral grey | `#7F66CB` / `#5942A0`            |
 | Retro Dark Basic   | Dark neutral grey  | `#EAEAEA` / `#ADADAD`            |
 | Retro Light Basic  | Light neutral grey | `#444444` / `#6F6F6F`            |
 
@@ -94,6 +94,8 @@ A beautiful core color is useless if the IDE is hard to read.
 - **Neutral greys:** no blue or green tint in the UI greys.
 - **Easy on the eyes:** light variants use a light grey instead of white, to cut glare.
 - **The core color stays subtle:** focus, accents and IntelliJ's own icons, never large areas.
+- **Same intensity in every color:** every core color is as intense as the pink (3.4:1 contrast on the
+  dark editor background), so no color stands out more than another.
 - **Git colors keep their usual meaning:** green for added, blue for modified, red for conflicts and
   untracked, grey for ignored, with a soft neon touch.
 
@@ -143,7 +145,7 @@ atomic-punk-theme/
         ├── retro-light-pink/           # light variant: the same two files
         ├── retro-*-orange/             # Orange variants, with the #DA3B01 core
         ├── retro-*-green/              # Green variants, with the #328707 core
-        ├── retro-*-purple/             # Purple variants, with the #8F4DFF core
+        ├── retro-*-purple/             # Purple variants, with the #7F66CB core
         └── retro-*-basic/              # Basic variants: no color, #EAEAEA (dark) and #444444 (light) greys
 ```
 

@@ -4,11 +4,11 @@
     <option name="ANNOTATIONS_COLOR" value="A6A5A5"/>
     <option name="Bookmark.Mnemonic.iconForeground" value="A6A5A5"/>
     <option name="Bookmark.Mnemonic.iconBackground" value="424141"/>
-    <option name="Bookmark.Mnemonic.iconBorderColor" value="8F4DFF"/>
+    <option name="Bookmark.Mnemonic.iconBorderColor" value="7F66CB"/>
     <option name="BookmarkMnemonicIcon.foreground" value="A6A5A5"/>
     <option name="BookmarkMnemonicIcon.background" value="424141"/>
-    <option name="BookmarkMnemonicIcon.borderColor" value="8F4DFF"/>
-    <option name="CARET_COLOR" value="8F4DFF"/>
+    <option name="BookmarkMnemonicIcon.borderColor" value="7F66CB"/>
+    <option name="CARET_COLOR" value="7F66CB"/>
     <option name="CARET_ROW_COLOR" value="2D2C2C"/>
     <option name="CONSOLE_BACKGROUND_KEY" value=""/>
     <option name="DELETED_LINES_COLOR" value="#ef596f"/>
@@ -42,9 +42,9 @@
     <option name="HTML_TAG_TREE_LEVEL5" value="#d55fde"/>
     <option name="INDENT_GUIDE" value="3F3E3E"/>
     <option name="INFORMATION_HINT" value="424141"/>
-    <option name="JUPYTER.CELL_UNDER_CARET_COMMAND_MODE_STRIPE_COLOR" value="8F4DFF" />
+    <option name="JUPYTER.CELL_UNDER_CARET_COMMAND_MODE_STRIPE_COLOR" value="7F66CB" />
     <option name="JUPYTER.CODE_CELL_BACKGROUND" value="313030" />
-    <option name="JUPYTER.GUTTER_INPUT_EXECUTION_COUNT" value="8F4DFF" />
+    <option name="JUPYTER.GUTTER_INPUT_EXECUTION_COUNT" value="7F66CB" />
     <option name="JUPYTER.SAUSAGE_BUTTON_BORDER_COLOR" value="302F2F" />
     <option name="LINE_NUMBERS_COLOR" value="4E4E49"/>
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="8A8A82"/>
@@ -2040,7 +2040,7 @@
     <option name="SEARCH_RESULT_ATTRIBUTES">
       <value>
         <option name="BACKGROUND" value="4A4A45"/>
-        <option name="EFFECT_COLOR" value="8F4DFF"/>
+        <option name="EFFECT_COLOR" value="7F66CB"/>
       </value>
     </option>
     <option name="SLIM_BAD_CHARACTER">
@@ -2170,8 +2170,8 @@
     <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
       <value>
         <option name="BACKGROUND" value="4A4A45"/>
-        <option name="EFFECT_COLOR" value="8F4DFF"/>
-        <option name="ERROR_STRIPE_COLOR" value="8F4DFF"/>
+        <option name="EFFECT_COLOR" value="7F66CB"/>
+        <option name="ERROR_STRIPE_COLOR" value="7F66CB"/>
       </value>
     </option>
     <option name="TODO_DEFAULT_ATTRIBUTES">
@@ -2259,7 +2259,7 @@
     <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
       <value>
         <option name="BACKGROUND" value="4A4A45"/>
-        <option name="EFFECT_COLOR" value="8F4DFF"/>
+        <option name="EFFECT_COLOR" value="7F66CB"/>
       </value>
     </option>
     <option name="WRONG_REFERENCES_ATTRIBUTES">
