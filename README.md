@@ -113,7 +113,11 @@ A beautiful core color is useless if the IDE is hard to read.
 
 ### From JetBrains Marketplace
 
-Coming soon.
+1. In the IDE, open **Settings | Plugins | Marketplace**.
+2. Search for **Atomic Punk Theme** and click **Install**.
+3. Pick a variant in **Settings | Appearance & Behavior | Appearance | Theme**.
+
+Or get it from the [plugin page](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme).
 
 ### From disk
 
