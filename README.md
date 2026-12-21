@@ -41,6 +41,14 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 
 ![Retro Light Purple: light neutral greys with #5942A0 and #7F66CB accents](docs/screenshots/retro-light-purple.png)
 
+### Retro Dark Blue
+
+![Retro Dark Blue: dark neutral greys with #5175C4 accents](docs/screenshots/retro-dark-blue.png)
+
+### Retro Light Blue
+
+![Retro Light Blue: light neutral greys with #3C5791 and #5175C4 accents](docs/screenshots/retro-light-blue.png)
+
 ### Retro Dark Basic
 
 ![Retro Dark Basic: dark neutral greys with no color at all, #EAEAEA accents](docs/screenshots/retro-dark-basic.png)
@@ -61,6 +69,8 @@ Available for **IntelliJ IDEA** and the other JetBrains IDEs. Support for VS Cod
 | Retro Light Green  | Light neutral grey | `#328707` / `#275C0D`            |
 | Retro Dark Purple  | Dark neutral grey  | `#7F66CB` / `#5942A0`            |
 | Retro Light Purple | Light neutral grey | `#7F66CB` / `#5942A0`            |
+| Retro Dark Blue    | Dark neutral grey  | `#5175C4` / `#3C5791`            |
+| Retro Light Blue   | Light neutral grey | `#5175C4` / `#3C5791`            |
 | Retro Dark Basic   | Dark neutral grey  | `#EAEAEA` / `#ADADAD`            |
 | Retro Light Basic  | Light neutral grey | `#444444` / `#6F6F6F`            |
 
@@ -146,6 +156,7 @@ atomic-punk-theme/
         ├── retro-*-orange/             # Orange variants, with the #DA3B01 core
         ├── retro-*-green/              # Green variants, with the #328707 core
         ├── retro-*-purple/             # Purple variants, with the #7F66CB core
+        ├── retro-*-blue/               # Blue variants, with the #5175C4 core
         └── retro-*-basic/              # Basic variants: no color, #EAEAEA (dark) and #444444 (light) greys
 ```
 

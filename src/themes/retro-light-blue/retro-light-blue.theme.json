@@ -1,0 +1,710 @@
+{
+  "name": "Retro Light Blue",
+  "dark": false,
+  "author": "dlplaza",
+  "editorScheme": "/themes/retro-light-blue/retro-light-blue.xml",
+  "colors": {
+    "accentColor": "#5175C4",
+    "backgroundColor": "#C7C6C6",
+    "borderColor": "#B7B6B6",
+    "infoForeground": "#6B6A6A",
+    "foregroundColor": "#3d3c3c",
+    "notificationBackground": "#B1B0B0",
+    "selectionBackground": "#A4A3A3",
+    "selectionForeground": "#2E2D2D"
+  },
+  "ui": {
+    "*": {
+      "background": "backgroundColor",
+      "foreground": "#3d3c3c",
+      "infoForeground": "#7A7979",
+      "selectionBackground": {
+        "os.default": "selectionBackground",
+        "os.windows": "selectionBackground",
+        "os.mac": "selectionBackground"
+      },
+      "selectionForeground": {
+        "os.default": "selectionForeground",
+        "os.windows": "selectionForeground",
+        "os.mac": "selectionForeground"
+      },
+      "selectionInactiveBackground": "#ADACAC",
+      "selectionBackgroundInactive": "#ADACAC",
+      "disabledBackground": "backgroundColor",
+      "inactiveBackground": "backgroundColor",
+      "acceleratorForeground": "#282727",
+      "acceleratorSelectionForeground": "#282727",
+      "errorForeground": "#a12745",
+      "borderColor": "#B7B6B6",
+      "disabledBorderColor": "#B7B6B6",
+      "focusColor": "backgroundColor",
+      "focusedBorderColor": "#3C5791",
+      "separatorColor": "#B1B0B0",
+      "modifiedItemForeground": "accentColor",
+      "lightSelectionBackground": "#A4A3A3",
+      "hoverBackground": "#C1C0C0",
+      "underlineColor": "accentColor",
+      "inactiveUnderlineColor": "#3C5791",
+      "textBackground": "#B4B3B3"
+    },
+    "ActionButton": {
+      "hoverBackground": "#B1B0B0",
+      "hoverBorderColor": "#A3A2A2",
+      "pressedBackground": "#AFAEAE",
+      "pressedBorderColor": "#A1A0A0",
+      "focusedBorderColor": "#3C5791"
+    },
+    "BookmarkIcon.background": "#c9a35e",
+    "BookmarkMnemonicAssigned": {
+      "foreground": "#1e1d1d",
+      "background": "#AEADAD",
+      "borderColor": "#A09F9F"
+    },
+    "BookmarkMnemonicAvailable": {
+      "borderColor": "borderColor",
+      "foreground": "#555454",
+      "background": "#B1B0B0"
+    },
+    "BookmarkMnemonicCurrent": {
+      "borderColor": "accentColor",
+      "foreground": "#555454",
+      "background": "#BCBBBB"
+    },
+    "BookmarkMnemonicIcon": {
+      "foreground": "#555454",
+      "background": "#B1B0B0",
+      "borderColor": "accentColor"
+    },
+    "Button": {
+      "foreground": "#555454",
+      "startBackground": "#B1B0B0",
+      "endBackground": "#B1B0B0",
+      "startBorderColor": "#999898",
+      "endBorderColor": "#999898",
+      "shadowColor": "backgroundColor",
+      "focusedBorderColor": "#777676",
+      "default": {
+        "foreground": "#1e1d1d",
+        "startBackground": "#BAB9B9",
+        "endBackground": "#BAB9B9",
+        "startBorderColor": "accentColor",
+        "endBorderColor": "accentColor",
+        "focusedBorderColor": "#3C5791",
+        "focusColor": "#3C5791"
+      },
+      "arc": 8,
+      "minimumSize": "72,28",
+      "Split": {
+        "default": {
+          "separatorColor": "#6F8DCE"
+        }
+      }
+    },
+    "Borders": {
+      "color": "#B7B6B6",
+      "ContrastBorderColor": "#B7B6B6"
+    },
+    "ComboBox": {
+      "nonEditableBackground": "#C5C4C4",
+      "background": "#C5C4C4",
+      "selectionBackground": "#959494",
+      "ArrowButton": {
+        "iconColor": "#2f2e2e",
+        "disabledIconColor": "#818080",
+        "nonEditableBackground": "#C5C4C4"
+      },
+      "minimumSize": "49,28",
+      "padding": "1,9,1,6",
+      "modifiedItemForeground": "accentColor"
+    },
+    "ComboPopup.border": "1,1,1,1,b4b3b3",
+    "CompletionPopup": {
+      "background": "#B1B0B0",
+      "selectionBackground": "#ADACAC",
+      "matchForeground": "accentColor"
+    },
+    "ComplexPopup": {
+      "Header": {
+        "background": "backgroundColor"
+      }
+    },
+    "Component": {
+      "errorFocusColor": "#d4859a",
+      "inactiveErrorFocusColor": "#D39EAB",
+      "warningFocusColor": "#d5cb80",
+      "inactiveWarningFocusColor": "#d7d3a3",
+      "arc": 8,
+      "arrowAreaWidth": "28",
+      "focusColor": "#6F8DCE",
+      "focusedBorderColor": "#3C5791"
+    },
+    "Counter": {
+      "background": "#B1B0B0",
+      "foreground": "#3d3c3c"
+    },
+    "DefaultTabs": {
+      "underlineColor": "accentColor",
+      "inactiveUnderlineColor": "#3C5791",
+      "hoverBackground": "#BCBBBB"
+    },
+    "DragAndDrop": {
+      "areaForeground": "#3d3c3c",
+      "areaBackground": "#BCBBBB",
+      "areaBorderColor": "#B7B6B6",
+      "borderColor": "accentColor",
+      "rowBackground": "#5175C426"
+    },
+    "Editor": {
+      "background": "#CFCECE",
+      "foreground": "#3d3c3c",
+      "SearchField": {
+        "background": "#CBCACA"
+      },
+      "shortcutForeground": "accentColor",
+      "ToolTip": {
+        "background": "#BCBBBB",
+        "errorBackground": "#CBADAD",
+        "successBackground": "#B3CBB6",
+        "warningBackground": "#D0C1AC"
+      }
+    },
+    "EditorPane.inactiveBackground": "#CFCECE",
+    "EditorTabs": {
+      "underlinedTabBackground": "#CFCECE",
+      "inactiveUnderlinedTabBackground": "#CBCACA",
+      "underlineArc": 4,
+      "underlineHeight": 4,
+      "underlineColor": "accentColor",
+      "inactiveUnderlineColor": "#3C5791"
+    },
+    "FileColor": {
+      "Yellow": "#AEB7C5",
+      "Green": "#b6ceaf",
+      "Blue": "#a0b4d4",
+      "Violet": "#bea2dc",
+      "Orange": "#cdbbae",
+      "Rose": "#d5a9bc"
+    },
+    "GotItTooltip": {
+      "foreground": "#3d3c3c",
+      "background": "#B1B0B0",
+      "borderColor": "#8D8C8C",
+      "linkForeground": "#3C5791",
+      "shortcutForeground": "infoForeground",
+      "Button": {
+        "contrastBackground": "accentColor"
+      },
+      "linkUnderlineHoveredColor": "#3C5791",
+      "codeBackground": "#A2A1A1",
+      "animationBackground": "#CBCACA"
+    },
+    "Label": {
+      "infoForeground": "infoForeground",
+      "successForeground": "#346327"
+    },
+    "Lesson": {
+      "Tooltip.background": "#B1B0B0",
+      "Tooltip.spanBackground": "accentColor",
+      "Tooltip.foreground": "#ffffff",
+      "shortcutBackground": "#A4A3A3"
+    },
+    "Link": {
+      "activeForeground": "#3C5791",
+      "hoverForeground": "#3C5791",
+      "pressedForeground": "#3C5791",
+      "visitedForeground": "#3C5791",
+      "focusedBorderColor": "#3C5791",
+      "secondaryForeground": "#3C5791"
+    },
+    "List": {
+      "selectionBackground": "#959494",
+      "selectionForeground": "#ffffff",
+      "rowHeight": 24,
+      "border": "4,0,4,0",
+      "Button.separatorInset": 4,
+      "Button.leftRightInset": 8,
+      "hoverBackground": "#C1C0C0",
+      "Button": {
+        "hoverBackground": "#C1C0C0"
+      },
+      "hoverInactiveBackground": "#C1C0C0"
+    },
+    "MainToolbar": {
+      "inactiveBackground": "#C0BFBF",
+      "background": "#B9B8B8",
+      "Dropdown": {
+        "hoverBackground": "#B1B0B0",
+        "maxWidth": 350
+      },
+      "Icon.insets": "5,5,5,5"
+    },
+    "MemoryIndicator": {
+      "allocatedBackground": "#8CA2D0",
+      "usedBackground": "#7a95cd"
+    },
+    "Notification": {
+      "background": "notificationBackground",
+      "borderColor": "#8D8C8C",
+      "errorForeground": "#3d3c3c",
+      "errorBackground": "#d4a1ae",
+      "errorBorderColor": "#692746",
+      "MoreButton": {
+        "background": "#C1C0C0",
+        "innerBorderColor": "#8D8C8C"
+      },
+      "ToolWindow": {
+        "informativeForeground": "#3d3c3c",
+        "informativeBackground": "#8699d3",
+        "informativeBorderColor": "#252555",
+        "warningForeground": "#3d3c3c",
+        "warningBackground": "#D9BF8C",
+        "warningBorderColor": "#5f4422",
+        "errorForeground": "#3d3c3c",
+        "errorBackground": "#d4859a",
+        "errorBorderColor": "#552029"
+      },
+      "Shadow.borderInsets": "5,5,5,5",
+      "linkForeground": "#3C5791"
+    },
+    "NotificationsToolwindow.newNotification.background": "notificationBackground",
+    "NotificationsToolwindow.newNotification.hoverBackground": "#B1B0B0",
+    "NotificationsToolwindow.Notification.hoverBackground": "#B1B0B0",
+    "Panel.background": "backgroundColor",
+    "ParameterInfo": {
+      "background": "#B1B0B0",
+      "foreground": "#3d3c3c",
+      "infoForeground": "#7A7979",
+      "currentParameterForeground": "#1e1d1d",
+      "currentOverloadBackground": "#A4A3A3",
+      "lineSeparatorColor": "#A9A8A8"
+    },
+    "Plugins": {
+      "background": "backgroundColor",
+      "disabledForeground": "#7A7979",
+      "hoverBackground": "#BCBBBB",
+      "lightSelectionBackground": "#A4A3A3",
+      "tagBackground": "#ACABAB",
+      "tagForeground": "#3d3c3c",
+      "Button": {
+        "installForeground": "accentColor",
+        "installBorderColor": "accentColor",
+        "installFillForeground": "#ffffff",
+        "installFillBackground": "accentColor",
+        "updateForeground": "#ffffff",
+        "updateBackground": "accentColor",
+        "updateBorderColor": "accentColor",
+        "installBackground": "#C7C6C6",
+        "installFocusedBackground": "#C7C6C6"
+      },
+      "SearchField": {
+        "background": "#CBCACA",
+        "borderColor": "#B6B5B5"
+      },
+      "SectionHeader.background": "#ACABAB",
+      "Tab": {
+        "selectedForeground": "#3d3c3c",
+        "selectedBackground": "#BCBBBB",
+        "hoverBackground": "#BCBBBB"
+      },
+      "paidTagBackground": "#A4A3A3"
+    },
+    "Popup": {
+      "background": "#CBCACA",
+      "paintBorder": false,
+      "borderColor": "#B9B8B8",
+      "Toolbar.borderColor": "#A3A2A2",
+      "Header.activeBackground": "#ACABAB",
+      "Header.inactiveBackground": "#C4C3C3",
+      "Advertiser": {
+        "foreground": "#7A7979",
+        "borderColor": "#B7B6B6"
+      }
+    },
+    "ProgressBar": {
+      "trackColor": "#C9C8C8",
+      "progressColor": "accentColor",
+      "indeterminateStartColor": "#313469",
+      "indeterminateEndColor": "accentColor",
+      "failedColor": "#caa9b2",
+      "failedEndColor": "#bd3c5f",
+      "passedColor": "#adc9c9",
+      "passedEndColor": "#1D8150",
+      "progressCounterBackground": "accentColor"
+    },
+    "RunWidget": {
+      "foreground": "#252424",
+      "separatorColor": "#171616",
+      "background": "#BAB9B9"
+    },
+    "SearchEverywhere": {
+      "Advertiser.foreground": "#7A7979",
+      "Header.background": "backgroundColor",
+      "SearchField": {
+        "background": "#CBCACA",
+        "borderColor": "#B6B5B5"
+      },
+      "Tab": {
+        "selectedForeground": "#3d3c3c",
+        "selectedBackground": "#BCBBBB"
+      },
+      "List": {
+        "settingsBackground": "#B7B6B6"
+      }
+    },
+    "SearchMatch": {
+      "startBackground": "accentColor",
+      "endBackground": "accentColor"
+    },
+    "SidePanel.background": "backgroundColor",
+    "SpeedSearch": {
+      "foreground": "#3d3c3c",
+      "borderColor": "#A3A2A2",
+      "background": "#B1B0B0",
+      "errorForeground": "#ae1128"
+    },
+    "Settings.Spotlight.borderColor": "accentColor",
+    "StatusBar.background": "baseBackground",
+    "TabbedPane": {
+      "underlineColor": "accentColor",
+      "contentAreaColor": "#BCBBBB",
+      "hoverColor": "#BCBBBB",
+      "tabHeight": 40,
+      "tabSelectionArc": 4,
+      "tabInsets": "0,12,0,12",
+      "focusColor": "#A4A3A3",
+      "selected": "#A4A3A3"
+    },
+    "Table": {
+      "background": "#CBCACA",
+      "stripeColor": "#C4C3C3",
+      "selectionForeground": "#ffffff",
+      "foreground": "#3d3c3c",
+      "dropLineColor": "#2f2e2e",
+      "focusCellForeground": "#2f2e2e",
+      "gridColor": "#6C6B6B",
+      "lightSelectionInactiveForeground": "#3d3c3c",
+      "lightSelectionForeground": "#3d3c3c",
+      "selectionBackground": "#989797",
+      "selectionInactiveForeground": "#3d3c3c",
+      "lightSelectionBackground": "#959494",
+      "lightSelectionInactiveBackground": "#A4A3A3",
+      "hoverBackground": "#C1C0C0",
+      "alternativeRowBackground": "#C7C6C6",
+      "hoverInactiveBackground": "#C1C0C0"
+    },
+    "Tag.background": "#B1B0B0",
+    "TextArea": {
+      "background": "#CBCACA",
+      "selectionBackground": "#959494"
+    },
+    "TextField": {
+      "background": "#CBCACA",
+      "selectionBackground": "#959494",
+      "minimumSize": "49,28"
+    },
+    "ToggleButton": {
+      "onForeground": "#ffffff",
+      "onBackground": "accentColor",
+      "offForeground": "#595858",
+      "offBackground": "#B1B0B0",
+      "borderColor": "#A3A2A2",
+      "buttonColor": "#7A7979"
+    },
+    "ToolTip": {
+      "background": "#B1B0B0",
+      "linkForeground": "#3C5791"
+    },
+    "ToolWindow": {
+      "background": "backgroundColor",
+      "Button": {
+        "hoverBackground": "#BCBBBB",
+        "selectedBackground": "#B1B0B0",
+        "selectedForeground": "#3d3c3c",
+        "DragAndDrop": {
+          "buttonDropBackground": "#A4A3A3",
+          "buttonDropBorderColor": "accentColor",
+          "stripeBackground": "#C7C6C6"
+        }
+      },
+      "Header": {
+        "background": "#CFCECE",
+        "inactiveBackground": "#CBCACA",
+        "font.size.offset": 0
+      },
+      "HeaderTab": {
+        "hoverBackground": "#BCBBBB",
+        "hoverInactiveBackground": "#B1B0B0",
+        "selectedBackground": "#CFCECE",
+        "selectedInactiveBackground": "#CBCACA",
+        "underlineColor": "accentColor",
+        "inactiveUnderlineColor": "#3C5791"
+      },
+      "Stripe": {
+        "background": "#B9B8B8",
+        "DragAndDrop": {
+          "separatorColor": "accentColor"
+        }
+      },
+      "DragAndDrop": {
+        "areaBackground": "#5175C433",
+        "hintBackground": "#5175C41A"
+      }
+    },
+    "TitlePane": {
+      "infoForeground": "infoForeground",
+      "inactiveInfoForeground": "#7A7979",
+      "Button.preferredSize": "40,40",
+      "Button.preferredSize.compact": "40,30"
+    },
+    "Tree": {
+      "selectionBackground": "#959494",
+      "modifiedItemForeground": "accentColor",
+      "selectionInactiveForeground": "foregroundColor",
+      "rowHeight": 20,
+      "border": "4,12,4,12",
+      "hoverBackground": "#C1C0C0",
+      "selectionBorderColor": "#A4A3A3",
+      "hoverInactiveBackground": "#C1C0C0",
+      "textBackground": "#C7C6C6"
+    },
+    "ValidationTooltip": {
+      "errorBackground": "#d4859a",
+      "errorBorderColor": "#802d43",
+      "warningBackground": "#D9BF8C",
+      "warningBorderColor": "#5f4422"
+    },
+    "VersionControl": {
+      "Log.Commit": {
+        "currentBranchBackground": "#C9C8C8",
+        "hoveredBackground": "#CCCBCB",
+        "unmatchedForeground": "#7A7979"
+      },
+      "RefLabel": {
+        "backgroundBrightness": 0.3,
+        "backgroundBase": "#7A7979",
+        "foreground": "#3d3c3c"
+      },
+      "FileHistory": {
+        "Commit": {
+          "selectedBranchBackground": "#A4A3A3"
+        }
+      }
+    },
+    "WelcomeScreen": {
+      "borderColor": "borderColor",
+      "Projects": {
+        "actions.background": "#BCBBBB",
+        "selectionInactiveBackground": "#ADACAC",
+        "actions": {
+          "selectionBackground": "#A4A3A3",
+          "selectionBorderColor": "accentColor"
+        }
+      },
+      "separatorColor": "#B6B5B5",
+      "SidePanel.background": "#CBCACA",
+      "Details.background": "backgroundColor",
+      "Frame": {
+        "DisclosureButton": {
+          "defaultBackground": "#C7C6C6"
+        }
+      }
+    },
+    "Ide": {
+      "Shadow.borderInsets": "16,16,16,16"
+    },
+    "Spinner": {
+      "minimumSize": "72,28",
+      "darcula": {
+        "enabledButtonColor": "#B1B0B0",
+        "disabledButtonColor": "#C7C6C6"
+      }
+    },
+    "StatusBar": {
+      "Breadcrumbs.chevronInset": 0,
+      "LightEditBackground": "#C7C6C6",
+      "background": "#B9B8B8",
+      "Breadcrumbs": {
+        "floatingBackground": "#C7C6C6"
+      }
+    },
+    "HelpTooltip": {
+      "verticalGap": 6
+    },
+    "ContextHelp": {
+      "fontSizeOffset.os.windows": 0
+    },
+    "CombinedDiff": {
+      "BlockBorder": {
+        "selectedActiveColor": "accentColor"
+      }
+    },
+    "Debugger": {
+      "Variables": {
+        "changedValueForeground": "#3C5791",
+        "modifyingValueForeground": "#3C5791"
+      }
+    },
+    "SearchOption": {
+      "selectedBackground": "#A4A3A3",
+      "selectedHoveredBackground": "#C1C0C0",
+      "selectedPressedBackground": "#C1C0C0"
+    },
+    "SegmentedButton": {
+      "focusedSelectedButtonColor": "#A4A3A3",
+      "selectedButtonColor": "#818080"
+    },
+    "MainWindow": {
+      "background": "#B9B8B8",
+      "Tab": {
+        "selectedBackground": "#B4B3B3",
+        "selectedInactiveBackground": "#B4B3B3"
+      }
+    },
+    "Tooltip": {
+      "Learning": {
+        "background": "accentColor",
+        "borderColor": "accentColor",
+        "spanBackground": "#3C5791",
+        "stepNumberForeground": "#6F8DCE",
+        "secondaryActionForeground": "#6F8DCE"
+      }
+    },
+    "Badge": {
+      "blueBackground": "#3C5791",
+      "blueSecondaryBackground": "#3C579129",
+      "blueSecondaryForeground": "#3C5791"
+    },
+    "Bookmark": {
+      "MnemonicCurrent": {
+        "background": "#A4A3A3"
+      },
+      "Mnemonic": {
+        "iconBackground": "#BEB6A3"
+      }
+    },
+    "DataSummary": {
+      "Chart": {
+        "barColor": "accentColor"
+      }
+    },
+    "HelpBrowser": {
+      "titleHighlightForeground": "#3C5791"
+    },
+    "MainMenu": {
+      "selectionBackground": "#A4A3A3"
+    },
+    "Hyperlink": {
+      "linkColor": "#3C5791"
+    },
+    "Panel": {
+      "mouseShortcutBackground": "#C7C6C6"
+    },
+    "PopupMenu": {
+      "translucentBackground": "#B4B3B3"
+    },
+    "RadioButton": {
+      "darcula": {
+        "selectionEnabledColor": "#504F4F"
+      }
+    },
+    "Review": {
+      "Branch": {
+        "Background": "#AAA9A9"
+      }
+    },
+    "Slider": {
+      "buttonColor": "#585757"
+    },
+    "TableHeader": {
+      "bottomSeparatorColor": "#B0AFAF"
+    },
+    "Profiler": {
+      "CpuChart": {
+        "pointBorderColor": "#A6A5A5"
+      },
+      "MemoryChart": {
+        "pointBorderColor": "#A6A5A5"
+      }
+    },
+    "CompilationCharts": {
+      "background": {
+        "odd": "#C7C6C6",
+        "even": "#B7B6B6",
+        "default": "#C7C6C6"
+      },
+      "lineColor": "#818080"
+    },
+    "FlameGraph": {
+      "Tooltip": {
+        "scaleBackground": "#BCBBBB"
+      }
+    },
+    "LineProfiler": {
+      "Line": {
+        "labelBackground": "#ABAAAA"
+      },
+      "HotLine": {
+        "labelBackground": "#C0A3A8"
+      },
+      "IgnoredLine": {
+        "labelBackground": "#ABAAAA"
+      }
+    },
+    "Recap": {
+      "cardBackground": "#CAC9C9",
+      "cardBorderColor": "#BCBBBB",
+      "cardHeaderLinkBackground": "#B4B3B3",
+      "chroniclesBackground": "#B4B3B3",
+      "chroniclesBorderColor": "#A6A5A5",
+      "chroniclesBackgroundHovered": "#9DA5AD",
+      "errorBackground": "#D0C1AC"
+    },
+    "CodeWithMe": {
+      "Buttons": {
+        "LinkCopied": {
+          "Background": "#76B97B"
+        },
+        "RedButton": {
+          "Background": "#C7C6C6"
+        }
+      },
+      "EndSessionPopup": {
+        "Background": "#B7B6B6"
+      }
+    },
+    "PresentationAssistant": {
+      "Pale": {
+        "PopupBackground": "#B7B6B6"
+      }
+    },
+    "ManagedIdeBadgeBackground": "#B7B6B6",
+    "ManagedIdeBadgeBackgroundHover": "#ACABAB",
+    "Banner": {
+      "infoBackground": "#A2B1D2",
+      "infoBorderColor": "#35538F",
+      "successBackground": "#B3CBB6",
+      "successBorderColor": "#375239",
+      "warningBackground": "#D0C1AC",
+      "warningBorderColor": "#5E4D33",
+      "errorBackground": "#CBADAD",
+      "errorBorderColor": "#5E3838"
+    }
+  },
+  "icons": {
+    "ColorPalette": {
+      "Checkbox.Background.Default": "#CBCACA",
+      "Checkbox.Border.Default": "#9E9D9D",
+      "Checkbox.Foreground.Selected": "#FFFFFF",
+      "Checkbox.Focus.Wide": "#3C5791",
+      "Checkbox.Focus.Thin.Default": "#3C5791",
+      "Checkbox.Focus.Thin.Selected": "#3C5791",
+      "Checkbox.Background.Disabled": "#C7C6C6",
+      "Checkbox.Border.Disabled": "#B6B5B5",
+      "Checkbox.Foreground.Disabled": "#7A7979",
+      "#6C707E": "#3C5791",
+      "Checkbox.Background.Selected": "#3C5791",
+      "Checkbox.Border.Selected": "#3C5791"
+    }
+  },
+  "parentTheme": "ExperimentalLightWithLightHeader"
+}

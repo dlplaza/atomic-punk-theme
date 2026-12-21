@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>dlplaza.atomic-punk-theme</id>
   <name>Atomic Punk Theme</name>
-  <version>1.4.3</version>
+  <version>1.5.0</version>
   <vendor url="https://github.com/dlplaza">dlplaza</vendor>
   <idea-version since-build="253"/>
   <depends>com.intellij.modules.platform</depends>
@@ -20,11 +20,20 @@ The Basic variants skip the color entirely: only neutral greys.</p>
   <li><b>Retro Light Green</b>: light neutral greys (no glaring white) with subtle #275C0D and #328707 accents.</li>
   <li><b>Retro Dark Purple</b>: dark neutral greys with subtle #7F66CB accents.</li>
   <li><b>Retro Light Purple</b>: light neutral greys (no glaring white) with subtle #5942A0 and #7F66CB accents.</li>
+  <li><b>Retro Dark Blue</b>: dark neutral greys with subtle #5175C4 accents.</li>
+  <li><b>Retro Light Blue</b>: light neutral greys (no glaring white) with subtle #3C5791 and #5175C4 accents.</li>
   <li><b>Retro Dark Basic</b>: dark neutral greys with no color at all, #EAEAEA accents.</li>
   <li><b>Retro Light Basic</b>: light neutral greys with no color at all, #444444 accents.</li>
 </ul>
 <p>Choose a variant in Settings | Appearance &amp; Behavior | Appearance | Theme.</p>]]></description>
   <change-notes><![CDATA[
+<p><b>1.5.0</b></p>
+<ul>
+  <li>New variants <b>Retro Dark Blue</b> and <b>Retro Light Blue</b>: the same themes with the #5175C4 core color.</li>
+  <li>Purple variants: a softer core color, #7F66CB instead of #8F4DFF: less neon and with the same intensity as the other colors.</li>
+  <li>Light variants: selected rows in the project tree, lists and tables now stand out from the panel as much as in the dark variants.</li>
+  <li>Dark variants: the GitHub Copilot MCP Log, thread and attach icons now take the core color, like the rest of the icons.</li>
+</ul>
 <p><b>1.4.3</b></p>
 <ul>
   <li>Internal: removed a duplicated dependency declaration. Nothing changes in the themes.</li>
@@ -75,6 +84,8 @@ The Basic variants skip the color entirely: only neutral greys.</p>
     <themeProvider id="2f9b0df1-ff47-4ace-a8a9-cc70fb3c74fd" path="/themes/retro-light-green/retro-light-green.theme.json"/>
     <themeProvider id="b25d594d-20c4-4fa2-8401-1b09bedeba64" path="/themes/retro-dark-purple/retro-dark-purple.theme.json"/>
     <themeProvider id="58703bff-c388-48c4-85f7-970610aa9615" path="/themes/retro-light-purple/retro-light-purple.theme.json"/>
+    <themeProvider id="6ee8a888-ccb6-4e48-9967-cdf8bbfeabbb" path="/themes/retro-dark-blue/retro-dark-blue.theme.json"/>
+    <themeProvider id="0661a6e8-0ae0-44c1-95b4-47c5e4c8fe39" path="/themes/retro-light-blue/retro-light-blue.theme.json"/>
     <themeProvider id="09a2f502-3d88-4270-ade6-c8183898147a" path="/themes/retro-dark-basic/retro-dark-basic.theme.json"/>
     <themeProvider id="2d187816-0136-498e-946a-aaf74d871142" path="/themes/retro-light-basic/retro-light-basic.theme.json"/>
   </extensions>
