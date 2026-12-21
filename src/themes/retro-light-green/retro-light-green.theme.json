@@ -10,7 +10,7 @@
     "infoForeground": "#6B6A6A",
     "foregroundColor": "#3d3c3c",
     "notificationBackground": "#B1B0B0",
-    "selectionBackground": "#BCBBBB",
+    "selectionBackground": "#A4A3A3",
     "selectionForeground": "#2E2D2D"
   },
   "ui": {
@@ -28,8 +28,8 @@
         "os.windows": "selectionForeground",
         "os.mac": "selectionForeground"
       },
-      "selectionInactiveBackground": "#C4C3C3",
-      "selectionBackgroundInactive": "#C4C3C3",
+      "selectionInactiveBackground": "#ADACAC",
+      "selectionBackgroundInactive": "#ADACAC",
       "disabledBackground": "backgroundColor",
       "inactiveBackground": "backgroundColor",
       "acceleratorForeground": "#282727",
@@ -41,7 +41,7 @@
       "focusedBorderColor": "#275C0D",
       "separatorColor": "#B1B0B0",
       "modifiedItemForeground": "accentColor",
-      "lightSelectionBackground": "#BCBBBB",
+      "lightSelectionBackground": "#A4A3A3",
       "hoverBackground": "#C1C0C0",
       "underlineColor": "accentColor",
       "inactiveUnderlineColor": "#275C0D",
@@ -107,7 +107,7 @@
     "ComboBox": {
       "nonEditableBackground": "#C5C4C4",
       "background": "#C5C4C4",
-      "selectionBackground": "#AEADAD",
+      "selectionBackground": "#959494",
       "ArrowButton": {
         "iconColor": "#2f2e2e",
         "disabledIconColor": "#818080",
@@ -120,7 +120,7 @@
     "ComboPopup.border": "1,1,1,1,b4b3b3",
     "CompletionPopup": {
       "background": "#B1B0B0",
-      "selectionBackground": "#C4C3C3",
+      "selectionBackground": "#ADACAC",
       "matchForeground": "accentColor"
     },
     "ComplexPopup": {
@@ -206,7 +206,7 @@
       "Tooltip.background": "#B1B0B0",
       "Tooltip.spanBackground": "accentColor",
       "Tooltip.foreground": "#ffffff",
-      "shortcutBackground": "#BCBBBB"
+      "shortcutBackground": "#A4A3A3"
     },
     "Link": {
       "activeForeground": "#275C0D",
@@ -217,7 +217,7 @@
       "secondaryForeground": "#275C0D"
     },
     "List": {
-      "selectionBackground": "#AEADAD",
+      "selectionBackground": "#959494",
       "selectionForeground": "#ffffff",
       "rowHeight": 24,
       "border": "4,0,4,0",
@@ -275,14 +275,14 @@
       "foreground": "#3d3c3c",
       "infoForeground": "#7A7979",
       "currentParameterForeground": "#1e1d1d",
-      "currentOverloadBackground": "#BCBBBB",
+      "currentOverloadBackground": "#A4A3A3",
       "lineSeparatorColor": "#A9A8A8"
     },
     "Plugins": {
       "background": "backgroundColor",
       "disabledForeground": "#7A7979",
       "hoverBackground": "#BCBBBB",
-      "lightSelectionBackground": "#BCBBBB",
+      "lightSelectionBackground": "#A4A3A3",
       "tagBackground": "#ACABAB",
       "tagForeground": "#3d3c3c",
       "Button": {
@@ -306,7 +306,7 @@
         "selectedBackground": "#BCBBBB",
         "hoverBackground": "#BCBBBB"
       },
-      "paidTagBackground": "#BCBBBB"
+      "paidTagBackground": "#A4A3A3"
     },
     "Popup": {
       "background": "#CBCACA",
@@ -371,8 +371,8 @@
       "tabHeight": 40,
       "tabSelectionArc": 4,
       "tabInsets": "0,12,0,12",
-      "focusColor": "#BCBBBB",
-      "selected": "#BCBBBB"
+      "focusColor": "#A4A3A3",
+      "selected": "#A4A3A3"
     },
     "Table": {
       "background": "#CBCACA",
@@ -384,10 +384,10 @@
       "gridColor": "#6C6B6B",
       "lightSelectionInactiveForeground": "#3d3c3c",
       "lightSelectionForeground": "#3d3c3c",
-      "selectionBackground": "#B1B0B0",
+      "selectionBackground": "#989797",
       "selectionInactiveForeground": "#3d3c3c",
-      "lightSelectionBackground": "#ACABAB",
-      "lightSelectionInactiveBackground": "#BCBBBB",
+      "lightSelectionBackground": "#959494",
+      "lightSelectionInactiveBackground": "#A4A3A3",
       "hoverBackground": "#C1C0C0",
       "alternativeRowBackground": "#C7C6C6",
       "hoverInactiveBackground": "#C1C0C0"
@@ -395,11 +395,11 @@
     "Tag.background": "#B1B0B0",
     "TextArea": {
       "background": "#CBCACA",
-      "selectionBackground": "#ACABAB"
+      "selectionBackground": "#959494"
     },
     "TextField": {
       "background": "#CBCACA",
-      "selectionBackground": "#ACABAB",
+      "selectionBackground": "#959494",
       "minimumSize": "49,28"
     },
     "ToggleButton": {
@@ -421,7 +421,7 @@
         "selectedBackground": "#B1B0B0",
         "selectedForeground": "#3d3c3c",
         "DragAndDrop": {
-          "buttonDropBackground": "#BCBBBB",
+          "buttonDropBackground": "#A4A3A3",
           "buttonDropBorderColor": "accentColor",
           "stripeBackground": "#C7C6C6"
         }
@@ -457,13 +457,13 @@
       "Button.preferredSize.compact": "40,30"
     },
     "Tree": {
-      "selectionBackground": "#AEADAD",
+      "selectionBackground": "#959494",
       "modifiedItemForeground": "accentColor",
       "selectionInactiveForeground": "foregroundColor",
       "rowHeight": 20,
       "border": "4,12,4,12",
       "hoverBackground": "#C1C0C0",
-      "selectionBorderColor": "#BCBBBB",
+      "selectionBorderColor": "#A4A3A3",
       "hoverInactiveBackground": "#C1C0C0",
       "textBackground": "#C7C6C6"
     },
@@ -486,7 +486,7 @@
       },
       "FileHistory": {
         "Commit": {
-          "selectedBranchBackground": "#BCBBBB"
+          "selectedBranchBackground": "#A4A3A3"
         }
       }
     },
@@ -494,9 +494,9 @@
       "borderColor": "borderColor",
       "Projects": {
         "actions.background": "#BCBBBB",
-        "selectionInactiveBackground": "#C4C3C3",
+        "selectionInactiveBackground": "#ADACAC",
         "actions": {
-          "selectionBackground": "#BCBBBB",
+          "selectionBackground": "#A4A3A3",
           "selectionBorderColor": "accentColor"
         }
       },
@@ -545,12 +545,12 @@
       }
     },
     "SearchOption": {
-      "selectedBackground": "#BCBBBB",
+      "selectedBackground": "#A4A3A3",
       "selectedHoveredBackground": "#C1C0C0",
       "selectedPressedBackground": "#C1C0C0"
     },
     "SegmentedButton": {
-      "focusedSelectedButtonColor": "#BCBBBB",
+      "focusedSelectedButtonColor": "#A4A3A3",
       "selectedButtonColor": "#818080"
     },
     "MainWindow": {
@@ -576,7 +576,7 @@
     },
     "Bookmark": {
       "MnemonicCurrent": {
-        "background": "#BCBBBB"
+        "background": "#A4A3A3"
       },
       "Mnemonic": {
         "iconBackground": "#BEB6A3"
@@ -591,7 +591,7 @@
       "titleHighlightForeground": "#275C0D"
     },
     "MainMenu": {
-      "selectionBackground": "#BCBBBB"
+      "selectionBackground": "#A4A3A3"
     },
     "Hyperlink": {
       "linkColor": "#275C0D"
