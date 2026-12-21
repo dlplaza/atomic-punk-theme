@@ -449,7 +449,9 @@
       "Checkbox.Background.Disabled.Dark": "#1B1A1A",
       "Checkbox.Border.Disabled.Dark": "#313030",
       "Checkbox.Foreground.Disabled.Dark": "#75756D",
-      "#CED0D6": "#EAEAEA"
+      "#CED0D6": "#EAEAEA",
+      "#C9CBD1": "#EAEAEA",
+      "#DFE1E5": "#EAEAEA"
     }
   }
 }
