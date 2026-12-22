@@ -1,5 +1,8 @@
 # Atomic Punk Theme
 
+[![JetBrains Marketplace version](https://img.shields.io/jetbrains/plugin/v/37488?label=JetBrains%20Marketplace)](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/37488)](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme)
+
 IDE themes with an underground retro punk look from the 80s and 90s.
 
 The code always keeps the **Atom One** palette many developers already know: One Dark Vivid on dark
