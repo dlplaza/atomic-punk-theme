@@ -1,4 +1,5 @@
 <idea-plugin>
+  <!-- TODO: add the VS Code version of the theme (branch feat/vscode-theme) -->
   <id>dlplaza.atomic-punk-theme</id>
   <name>Atomic Punk Theme</name>
   <version>1.5.0</version>
