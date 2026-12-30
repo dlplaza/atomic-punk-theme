@@ -1,12 +1,12 @@
-# Packages src\ into dist\atomic-punk-theme.jar (a .jar is a zip file).
-# Usage: powershell -ExecutionPolicy Bypass -File build.ps1
+# Packages intellij\src\ into intellij\dist\atomic-punk-theme.jar (a .jar is a zip file).
+# Usage: powershell -ExecutionPolicy Bypass -File intellij\build.ps1
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $src     = Join-Path $PSScriptRoot 'src'
 $dist    = Join-Path $PSScriptRoot 'dist'
 $jar     = Join-Path $dist 'atomic-punk-theme.jar'
-$license = Join-Path $PSScriptRoot 'LICENSE'
+$license = Join-Path $PSScriptRoot '..\LICENSE'
 
 New-Item -ItemType Directory -Force $dist | Out-Null
 if (Test-Path $jar) { Remove-Item $jar -Force }
