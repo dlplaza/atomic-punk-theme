@@ -78,6 +78,12 @@ Or get it from the [plugin page](https://plugins.jetbrains.com/plugin/37488-atom
 
 **Requirements:** a JetBrains IDE 2025.3 or newer.
 
+### Recommended font
+
+1. Download **FiraCode** from [Nerd Fonts](https://www.nerdfonts.com/font-downloads), unzip it and
+   install the **FiraCode Nerd Font Mono** files.
+2. In the IDE, open **Settings | Editor | Font** and pick **FiraCode Nerd Font Mono**.
+
 ## Building from source
 
 The build script needs Windows PowerShell 5.1 (included in Windows). The plugin itself works on any operating system.

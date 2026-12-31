@@ -68,6 +68,15 @@ A beautiful core color is useless if the IDE is hard to read.
 - **Git colors keep their usual meaning:** green for added, blue for modified, red for conflicts and
   untracked, grey for ignored, with a soft neon touch.
 
+## Recommended font
+
+The themes are designed and tested with **FiraCode Nerd Font Mono**, from
+[Nerd Fonts](https://www.nerdfonts.com/font-downloads). It is free (SIL Open Font License) and has
+thin strokes, so the code colors read clearly without tiring your eyes: a heavier font makes the same
+colors look stronger.
+
+Each editor's README explains how to set it.
+
 ## Project structure
 
 ```text
