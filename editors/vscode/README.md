@@ -74,7 +74,7 @@ Or get it from the [extension page](https://marketplace.visualstudio.com/items?i
 
 ### From a .vsix file
 
-1. Download `atomic-punk-theme-1.0.0.vsix` from the [Releases](https://github.com/dlplaza/atomic-punk-theme/releases) page,
+1. Download `atomic-punk-theme.vsix` from the [Releases](https://github.com/dlplaza/atomic-punk-theme/releases) page,
    or build it yourself (see below).
 2. In the **Extensions** view, click the `...` menu and choose **Install from VSIX...**.
 3. Select the `.vsix` file.
@@ -94,14 +94,18 @@ Or get it from the [extension page](https://marketplace.visualstudio.com/items?i
 
 ## Building from source
 
-The themes in `themes/` are generated from the IntelliJ themes, so both editors always share the same
-colors. To package the extension, run this inside the `editors/vscode/` folder (it needs Node.js):
+The themes in `src/themes/` are generated from the IntelliJ themes, so both editors always share the same
+colors. The build script needs Windows PowerShell 5.1 (included in Windows) and Node.js.
 
 ```powershell
-npx @vscode/vsce package --out dist/
+powershell -ExecutionPolicy Bypass -File editors/vscode/build.ps1
 ```
 
-It writes `editors/vscode/dist/atomic-punk-theme-1.0.0.vsix`. `@vscode/vsce` is Microsoft's official packaging tool.
+It writes `editors/vscode/dist/atomic-punk-theme.vsix` with `@vscode/vsce`, Microsoft's official
+packaging tool. It copies the root `LICENSE` into the package while it runs and removes the copy afterwards.
+
+> **Read the script before running it.** `-ExecutionPolicy Bypass` lets PowerShell run a script that
+> Windows would otherwise block. `build.ps1` is short: it runs `vsce` and writes `editors/vscode/dist/`.
 
 ## Extension structure
 
@@ -109,7 +113,7 @@ It writes `editors/vscode/dist/atomic-punk-theme-1.0.0.vsix`. `@vscode/vsce` is 
 editors/vscode/
 ├── package.json                        # extension id, name, version and the 12 themes
 └── src/                                # everything the themes need
-    ├── images/icon.png                 # extension icon (128x128)
+    ├── assets/atomic-punk-theme-icon.png   # extension icon (128x128)
     └── themes/                         # one file per variant
         ├── retro-dark-pink-color-theme.json    # UI colors, syntax colors and semantic colors
         ├── retro-light-pink-color-theme.json
