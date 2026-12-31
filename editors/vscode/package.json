@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "publisher": "dlplaza",
   "license": "MIT",
-  "icon": "images/icon.png",
+  "icon": "src/images/icon.png",
   "galleryBanner": {
     "color": "#424141",
     "theme": "dark"
@@ -43,62 +43,62 @@
       {
         "label": "Retro Dark Pink",
         "uiTheme": "vs-dark",
-        "path": "./themes/retro-dark-pink-color-theme.json"
+        "path": "./src/themes/retro-dark-pink-color-theme.json"
       },
       {
         "label": "Retro Light Pink",
         "uiTheme": "vs",
-        "path": "./themes/retro-light-pink-color-theme.json"
+        "path": "./src/themes/retro-light-pink-color-theme.json"
       },
       {
         "label": "Retro Dark Orange",
         "uiTheme": "vs-dark",
-        "path": "./themes/retro-dark-orange-color-theme.json"
+        "path": "./src/themes/retro-dark-orange-color-theme.json"
       },
       {
         "label": "Retro Light Orange",
         "uiTheme": "vs",
-        "path": "./themes/retro-light-orange-color-theme.json"
+        "path": "./src/themes/retro-light-orange-color-theme.json"
       },
       {
         "label": "Retro Dark Green",
         "uiTheme": "vs-dark",
-        "path": "./themes/retro-dark-green-color-theme.json"
+        "path": "./src/themes/retro-dark-green-color-theme.json"
       },
       {
         "label": "Retro Light Green",
         "uiTheme": "vs",
-        "path": "./themes/retro-light-green-color-theme.json"
+        "path": "./src/themes/retro-light-green-color-theme.json"
       },
       {
         "label": "Retro Dark Purple",
         "uiTheme": "vs-dark",
-        "path": "./themes/retro-dark-purple-color-theme.json"
+        "path": "./src/themes/retro-dark-purple-color-theme.json"
       },
       {
         "label": "Retro Light Purple",
         "uiTheme": "vs",
-        "path": "./themes/retro-light-purple-color-theme.json"
+        "path": "./src/themes/retro-light-purple-color-theme.json"
       },
       {
         "label": "Retro Dark Blue",
         "uiTheme": "vs-dark",
-        "path": "./themes/retro-dark-blue-color-theme.json"
+        "path": "./src/themes/retro-dark-blue-color-theme.json"
       },
       {
         "label": "Retro Light Blue",
         "uiTheme": "vs",
-        "path": "./themes/retro-light-blue-color-theme.json"
+        "path": "./src/themes/retro-light-blue-color-theme.json"
       },
       {
         "label": "Retro Dark Basic",
         "uiTheme": "vs-dark",
-        "path": "./themes/retro-dark-basic-color-theme.json"
+        "path": "./src/themes/retro-dark-basic-color-theme.json"
       },
       {
         "label": "Retro Light Basic",
         "uiTheme": "vs",
-        "path": "./themes/retro-light-basic-color-theme.json"
+        "path": "./src/themes/retro-light-basic-color-theme.json"
       }
     ]
   }

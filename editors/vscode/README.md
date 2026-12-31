@@ -108,11 +108,12 @@ It writes `editors/vscode/dist/atomic-punk-theme-1.0.0.vsix`. `@vscode/vsce` is 
 ```text
 editors/vscode/
 ├── package.json                        # extension id, name, version and the 12 themes
-├── images/icon.png                     # extension icon (128x128)
-└── themes/                             # one file per variant
-    ├── retro-dark-pink-color-theme.json    # UI colors, syntax colors and semantic colors
-    ├── retro-light-pink-color-theme.json
-    └── ...                                 # Orange, Green, Purple, Blue and Basic, dark and light
+└── src/                                # everything the themes need
+    ├── images/icon.png                 # extension icon (128x128)
+    └── themes/                         # one file per variant
+        ├── retro-dark-pink-color-theme.json    # UI colors, syntax colors and semantic colors
+        ├── retro-light-pink-color-theme.json
+        └── ...                                 # Orange, Green, Purple, Blue and Basic, dark and light
 ```
 
 ## License
