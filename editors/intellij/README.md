@@ -3,7 +3,7 @@
 [![JetBrains Marketplace version](https://img.shields.io/jetbrains/plugin/v/37488?label=JetBrains%20Marketplace)](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/37488)](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme)
 
-**Version:** 1.5.0
+**Version:** 1.5.1
 
 The [Atomic Punk Theme](../../README.md) plugin for **IntelliJ IDEA** and the other JetBrains IDEs: 12 variants,
 each one a UI theme plus its editor color scheme.

@@ -11,7 +11,7 @@ itself: a light or dark base and a **core color** that shows up in subtle touche
 
 | Editor | Version | Get it | Details |
 |--------|---------|--------|---------|
-| IntelliJ IDEA and the other JetBrains IDEs | 1.5.0 | [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme) | [editors/intellij/README.md](editors/intellij/README.md) |
+| IntelliJ IDEA and the other JetBrains IDEs | 1.5.1 | [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme) | [editors/intellij/README.md](editors/intellij/README.md) |
 | VS Code | 1.0.0 | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=dlplaza.atomic-punk-theme) | [editors/vscode/README.md](editors/vscode/README.md) |
 
 Each editor has its own README with its screenshots, installation steps and version.
