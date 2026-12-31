@@ -176,7 +176,7 @@
         "meta.function-call entity.name.function"
       ],
       "settings": {
-        "foreground": "#BBBBBB"
+        "foreground": "#61AFEF"
       }
     },
     {
@@ -188,7 +188,7 @@
         "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "#BBBBBB"
+        "foreground": "#E5C07B"
       }
     },
     {
@@ -255,19 +255,15 @@
     }
   ],
   "semanticTokenColors": {
-    "function": "#BBBBBB",
-    "method": "#BBBBBB",
-    "function.declaration": "#61AFEF",
-    "method.declaration": "#61AFEF",
+    "function": "#61AFEF",
+    "method": "#61AFEF",
     "function.defaultLibrary": "#61AFEF",
     "method.defaultLibrary": "#61AFEF",
-    "class": "#BBBBBB",
-    "interface": "#BBBBBB",
-    "type": "#BBBBBB",
-    "class.declaration": "#E5C07B",
-    "interface.declaration": "#E5C07B",
-    "type.declaration": "#E5C07B",
+    "class": "#E5C07B",
+    "interface": "#E5C07B",
+    "type": "#E5C07B",
     "parameter": "#D19A66",
-    "property": "#EF596F"
+    "property": "#EF596F",
+    "variable.defaultLibrary": "#EF596F"
   }
 }
