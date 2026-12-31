@@ -12,7 +12,7 @@ itself: a light or dark base and a **core color** that shows up in subtle touche
 | Editor | Version | Get it | Details |
 |--------|---------|--------|---------|
 | IntelliJ IDEA and the other JetBrains IDEs | 1.5.0 | [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37488-atomic-punk-theme) | [editors/intellij/README.md](editors/intellij/README.md) |
-| VS Code | Coming soon | — | — |
+| VS Code | 1.0.0 | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=dlplaza.atomic-punk-theme) | [editors/vscode/README.md](editors/vscode/README.md) |
 
 Each editor has its own README with its screenshots, installation steps and version.
 
@@ -60,9 +60,10 @@ A beautiful core color is useless if the IDE is hard to read.
 
 - **Familiar code colors:** One Dark Vivid on dark variants, Atom One Light on light ones, tuned so every
   color keeps at least 4:1 contrast on its background.
+- **Easy-to-follow brackets:** brackets, braces and parentheses in the theme's yellow.
 - **Neutral greys:** no blue or green tint in the UI greys.
 - **Easy on the eyes:** light variants use a light grey instead of white, to cut glare.
-- **The core color stays subtle:** focus, accents and IntelliJ's own icons, never large areas.
+- **The core color stays subtle:** focus, accents and the editor's own icons, never large areas.
 - **Same intensity in every color:** every core color is as intense as the pink (3.4:1 contrast on the
   dark editor background), so no color stands out more than another.
 - **Git colors keep their usual meaning:** green for added, blue for modified, red for conflicts and
@@ -82,7 +83,8 @@ Each editor's README explains how to set it.
 ```text
 atomic-punk-theme/
 ├── docs/screenshots/               # screenshots, one folder per editor
-│   └── intellij/
+│   ├── intellij/
+│   └── vscode/
 ├── editors/                        # one folder per editor
 │   ├── intellij/                   # JetBrains plugin (see editors/intellij/README.md)
 │   └── vscode/                     # VS Code extension (see editors/vscode/README.md)

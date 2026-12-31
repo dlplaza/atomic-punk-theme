@@ -10,8 +10,6 @@ The [Atomic Punk Theme](https://github.com/dlplaza/atomic-punk-theme#readme) col
 palette many developers already know (One Dark Vivid on dark variants, a tuned Atom One Light on light
 ones), and each variant adds a **core color** in subtle touches, never in your face.
 
-The same themes are available for IntelliJ IDEA and the other JetBrains IDEs.
-
 ## Screenshots
 
 ### Retro Dark Pink
@@ -94,8 +92,7 @@ Or get it from the [extension page](https://marketplace.visualstudio.com/items?i
 
 ## Building from source
 
-The themes in `src/themes/` are generated from the IntelliJ themes, so both editors always share the same
-colors. The build script needs Windows PowerShell 5.1 (included in Windows) and Node.js.
+The build script needs Windows PowerShell 5.1 (included in Windows) and Node.js.
 
 Not on Windows? You don't need to build anything: install it from the Marketplace or download the ready-made
 `.vsix` from the [Releases](https://github.com/dlplaza/atomic-punk-theme/releases) page.
@@ -114,6 +111,9 @@ packaging tool. It copies the root `LICENSE` into the package while it runs and 
 
 ```text
 editors/vscode/
+├── .vscodeignore                       # files left out of the .vsix
+├── build.ps1                           # packages the extension into the .vsix
+├── CHANGELOG.md                        # what changed in each version (the Marketplace "Changelog" tab)
 ├── package.json                        # extension id, name, version and the 12 themes
 └── src/                                # everything the themes need
     ├── assets/atomic-punk-theme-icon.png   # extension icon (128x128)
@@ -122,6 +122,11 @@ editors/vscode/
         ├── retro-light-pink-color-theme.json
         └── ...                                 # Orange, Green, Purple, Blue and Basic, dark and light
 ```
+
+## Credits
+
+The editor color scheme is based on the [One Dark theme](https://github.com/one-dark/jetbrains-one-dark-theme)
+by Mark Skelton, licensed under the ISC License.
 
 ## License
 

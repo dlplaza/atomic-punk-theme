@@ -123,6 +123,11 @@ editors/intellij/
 
 Screenshots live in [`docs/screenshots/intellij/`](../../docs/screenshots/intellij) (not in the .jar).
 
+## Credits
+
+The editor color scheme is based on the [One Dark theme](https://github.com/one-dark/jetbrains-one-dark-theme)
+by Mark Skelton, licensed under the ISC License.
+
 ## License
 
 [MIT](../../LICENSE) © 2026 dlplaza. The One Dark notice is included in the [LICENSE](../../LICENSE) file.
