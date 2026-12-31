@@ -3,3 +3,6 @@ dist/
 
 # IntelliJ IDEA project settings (personal, may contain local paths)
 .idea/
+
+# Temporary copy of the root LICENSE that editors/vscode/build.ps1 adds while packaging
+editors/vscode/LICENSE
