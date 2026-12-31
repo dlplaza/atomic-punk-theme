@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- README: the version and installs badges work again.
+
 ## 1.0.0
 
 - First release: the 12 Atomic Punk variants (Pink, Orange, Green, Purple, Blue and Basic, each in dark and light).

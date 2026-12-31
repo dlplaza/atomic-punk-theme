@@ -1,9 +1,9 @@
 # Atomic Punk Theme for VS Code
 
-[![VS Code Marketplace version](https://img.shields.io/visual-studio-marketplace/v/dlplaza.atomic-punk-theme?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=dlplaza.atomic-punk-theme)
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/dlplaza.atomic-punk-theme)](https://marketplace.visualstudio.com/items?itemName=dlplaza.atomic-punk-theme)
+[![VS Code Marketplace version](https://vsmarketplacebadges.dev/version/dlplaza.atomic-punk-theme.svg?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=dlplaza.atomic-punk-theme)
+[![Installs](https://vsmarketplacebadges.dev/installs/dlplaza.atomic-punk-theme.svg)](https://marketplace.visualstudio.com/items?itemName=dlplaza.atomic-punk-theme)
 
-**Version:** 1.0.0
+**Version:** 1.0.1
 
 The [Atomic Punk Theme](https://github.com/dlplaza/atomic-punk-theme#readme) color themes for **VS Code**:
 12 variants with an underground retro punk look from the 80s and 90s. The code keeps the **Atom One**

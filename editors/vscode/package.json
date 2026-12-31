@@ -2,7 +2,7 @@
   "name": "atomic-punk-theme",
   "displayName": "Atomic Punk Theme",
   "description": "Editor themes with an underground retro punk look from the 80s and 90s, on the Atom One syntax colors. 12 variants, dark and light.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "dlplaza",
   "license": "MIT",
   "icon": "src/assets/atomic-punk-theme-icon.png",
