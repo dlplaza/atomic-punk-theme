@@ -97,6 +97,9 @@ Or get it from the [extension page](https://marketplace.visualstudio.com/items?i
 The themes in `src/themes/` are generated from the IntelliJ themes, so both editors always share the same
 colors. The build script needs Windows PowerShell 5.1 (included in Windows) and Node.js.
 
+Not on Windows? You don't need to build anything: install it from the Marketplace or download the ready-made
+`.vsix` from the [Releases](https://github.com/dlplaza/atomic-punk-theme/releases) page.
+
 ```powershell
 powershell -ExecutionPolicy Bypass -File editors/vscode/build.ps1
 ```

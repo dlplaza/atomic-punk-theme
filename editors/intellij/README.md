@@ -88,6 +88,9 @@ Or get it from the [plugin page](https://plugins.jetbrains.com/plugin/37488-atom
 
 The build script needs Windows PowerShell 5.1 (included in Windows). The plugin itself works on any operating system.
 
+Not on Windows? You don't need to build anything: install it from the Marketplace or download the ready-made
+`.jar` from the [Releases](https://github.com/dlplaza/atomic-punk-theme/releases) page.
+
 ```powershell
 powershell -ExecutionPolicy Bypass -File editors/intellij/build.ps1
 ```
